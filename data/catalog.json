@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T20:28:58+00:00",
+    "generated_at": "2026-11-30T08:15:02+00:00",
     "sources": {
       "SwitchPorts": "352 importados",
       "HB App Store": "518 importados",
@@ -5021,12 +5021,12 @@
       "type": "Juego homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "0.5",
+      "version": "1.0",
       "author": "StrongEnough",
       "url": "https://hb-app.store/switch/ButtonBreakSwitch",
       "download": "https://switch.cdn.fortheusers.org/zips/ButtonBreakSwitch.zip",
       "icon": "https://switch.cdn.fortheusers.org/packages/ButtonBreakSwitch/icon.png",
-      "description": "This is a port of the Button Break homebrew app for the Wii U.\\n\\nThis port is very similar to the homebrew app on the Wii U, but it is unfinished but still being worked on build by build.",
+      "description": "This is a port of Nightkingale's Button Break homebrew app for the Wii U.\\n\\nThis port is very similar to the homebrew app on the Wii U, just on the Switch.",
       "status": "Publicado en HB App Store"
     },
     {

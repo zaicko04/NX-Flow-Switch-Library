@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T20:28:59+00:00",
+    "generated_at": "2026-11-30T08:15:02+00:00",
     "port_count": 324,
     "repositories": 322,
     "statuses": {
@@ -858,7 +858,7 @@
       "requirements": "",
       "installation": "",
       "editions": "",
-      "checked_at": "2026-11-29T20:28:59+00:00"
+      "checked_at": "2026-11-30T08:15:02+00:00"
     },
     "https://github.com/DerilDX/silent-hill-decomp-nx": {
       "status": "readme_verified",
@@ -884,7 +884,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "CBFD-NX is an unofficial Conker's Bad Fur Day recompilation for Nintendo Switch. Features 60FPS at 720p portable/1080p docked at stock clocks, widescreen support, graphical enhancements (some of these are heavy and might break the game, use at your own discretion), texture pack, RetroAchievements, rumble. Requires your own ROM.",
       "overclock_source": "",
-      "checked_at": "2026-11-16T06:24:18+00:00"
+      "checked_at": "2026-11-30T08:15:02+00:00"
     },
     "https://github.com/DomazinUS/RaceWave46-Switch": {
       "status": "readme_verified",
@@ -4153,7 +4153,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-16T06:24:18+00:00"
+      "checked_at": "2026-11-30T08:15:02+00:00"
     },
     "https://github.com/xflipperkast/papascluckeria_nx": {
       "status": "readme_verified",
@@ -4166,7 +4166,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-16T06:24:18+00:00"
+      "checked_at": "2026-11-30T08:15:02+00:00"
     },
     "https://github.com/xflipperkast/papaspaleteria_nx": {
       "status": "readme_verified",
@@ -4179,7 +4179,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-16T06:24:18+00:00"
+      "checked_at": "2026-11-30T08:15:02+00:00"
     },
     "https://github.com/xflipperkast/pou_nx": {
       "status": "readme_verified",
