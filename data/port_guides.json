@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T01:57:31+00:00",
-    "port_count": 338,
-    "repositories": 336,
+    "generated_at": "2026-12-02T02:19:59+00:00",
+    "port_count": 343,
+    "repositories": 341,
     "statuses": {
-      "readme_verified": 336
+      "readme_verified": 341
     },
     "note": "Overclock details come from the authors; mentions are not evidence it is necessary.",
     "overclock_statuses": {
@@ -12,8 +12,8 @@
       "recommended": 3,
       "optional": 2,
       "not_required": 4,
-      "mentioned": 35,
-      "not_documented": 292
+      "mentioned": 34,
+      "not_documented": 298
     }
   },
   "by_repo": {
@@ -80,7 +80,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/1weell/RaceWave46-Switch": {
       "status": "readme_verified",
@@ -93,7 +93,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/6eone6/phigros_nx_cn": {
       "status": "readme_verified",
@@ -171,7 +171,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T07:52:43+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/BWDB07/afro-nx": {
       "status": "readme_verified",
@@ -652,7 +652,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/ChanseyIsTheBest/smk2_nx": {
       "status": "readme_verified",
@@ -834,7 +834,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/D35P4C1T0/snowboardkids2-recomp-switch": {
       "status": "readme_verified",
@@ -977,7 +977,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/HDErick/BO2-Requiem-NX": {
       "status": "readme_verified",
@@ -1003,7 +1003,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/HarbourMasters/Ghostship": {
       "status": "readme_verified",
@@ -1948,7 +1948,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "[!IMPORTANT] > Performance & Overclocking Recommendation: > This game is very CPU-heavy due to native real-time widescreen Mode 7 track transformation and multi-vehicle layer raster composition. For stable and stutter-free 60 FPS performance, it is strongly recommended to overclock your CPU to 1785 MHz (e.g. via sys-clk).\nPerformance & Overclocking Recommendation: > This game is very CPU-heavy due to native real-time widescreen Mode 7 track transformation and multi-vehicle layer raster composition. For stable and stutter-free 60 FPS performance, it is strongly recommended to overclock your CPU to 1785 MHz (e.g. via sys-clk).",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/Thorhax/GZDoom-NX-2026": {
       "status": "readme_verified",
@@ -1974,7 +1974,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/Thorhax/Gizmoduck-NX-Modern": {
       "status": "readme_verified",
@@ -2091,7 +2091,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/Thorhax/Simpsons-NX-Modern": {
       "status": "readme_verified",
@@ -2143,7 +2143,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "Fully playable, with a GPU renderer and the work spread over the CPU cores. Measured on a Switch at stock clocks, launched through the hbmenu title takeover (3 cores), widescreen and HD graphics on:",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/Thorhax/The-Simpsons-Hit-and-Run": {
       "status": "readme_verified",
@@ -2322,7 +2322,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/Zaydme/openaok": {
       "status": "readme_verified",
@@ -2400,7 +2400,7 @@
       "overclock_status": "not_required",
       "overclock_notes": "It runs at 60 fps on the Switch's stock clocks, with no overclock: 1080p docked and 720p handheld.\nThe platform layer on libnx and SDL2: audio at 48 kHz, controllers, the clocks, the system language - No overclock needed: the game leaves the clocks at stock. A CPU or GPU boost can still be set in `environment.txt` (put back on quit) - The pause menu's Screen %, anti-aliasing and texture filtering work on the Switch too",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/aks796/a8retry_nx": {
       "status": "readme_verified",
@@ -2803,7 +2803,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/boraeskicioglu/sonic_runners_adventure_nx": {
       "status": "readme_verified",
@@ -2933,7 +2933,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T07:52:43+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/cheviman/tmnt-port": {
       "status": "readme_verified",
@@ -2952,14 +2952,14 @@
       "status": "readme_verified",
       "readme_url": "https://github.com/christphe/project-dam-nx/blob/main/README.md",
       "reason": "",
-      "overview": "Project Dam\nA Nintendo Switch fork of the GoldenEye 007 PC Port\nby James Dansereau and its contributors.",
-      "requirements": "Windows: Windows 10 or 11, 64-bit. Nothing to install: the download\n carries its own runtime libraries and the one-time asset tool.\nLinux and Steam Deck: 64-bit x86 Linux with glibc 2.31 or newer (Ubuntu\n 20.04+, Debian 11+, Fedora 32+, SteamOS). SDL2 is bundled.\nmacOS (experimental): an Apple Silicon Mac (M1 or later) on macOS 14 or\n newer.\nGraphics: OpenGL 3.0 (practically any PC GPU from the last fifteen\n years)",
-      "installation": "1. Download the build for your system from\n Releases\n and extract it. On Windows, don't run the exe from inside the zip.\n2. Make a `data/` folder next to the executable and put your ROM in it as\n `ge007.ntsc-final.z64` (US version; check your ROM).\n3. Launch the game. The first start takes a few extra seconds while it\n prepares the game files from your ROM.\nWindows: if SmartScreen appears (the exe isn't code-signed), click\nMore info, then Run anyway.\nSteam Deck: add the executable as a non-Steam game. It starts in\n native 1280x800 fullscreen.\nmacOS: run `xattr -dr com.apple.quarantine ` once in\n Terminal, then start `./ge007.aarch64`",
-      "editions": "Is this an emulator?\nNo. The game's code is compiled natively for your PC, the same way the\nPerfect Dark PC port works. Graphics go through OpenGL, and the N64 hardware\nis replaced by a small port layer.\nDo I need the game?\nYes. You need a ROM of the US (NTSC-U) version, dumped from a cartridge you",
-      "overclock_status": "mentioned",
-      "overclock_notes": "draws every tick, so you get 60 fps with the game, physics and AI running at the N64's own speed. There is no CPU overclock or frame-skip patch involved, and the few spots in the game that behaved differently at one tick per frame",
+      "overview": "Project Dam\nAn opinionated fork of the GoldenEye 007 PC Port\nby James Dansereau and its contributors,",
+      "requirements": "Nintendo Switch: a console running custom firmware with the homebrew\n menu. Launch through title takeover (hold R while starting a game), not from\n the album applet: the game needs the full application memory.\nWindows and Linux (PC): 64-bit x86. Windows releases start with 0.4.0; before that, and for\n Linux, build from source (see below). The renderer is Vulkan, with OpenGL 3.0 as the fallback.\nInput: Switch controllers; on PC, keyboard and mouse or an",
+      "installation": "Switch\n\n1. Copy the `switch/` folder of the release archive to the root of the SD card.\n2. Copy your ROM to `switch/project-dam/data/ge007.ntsc-final.z64`.\n3. Start Project Dam from the homebrew menu. The first launch converts the\n ROM, with a progress bar (a few seconds); later launches skip it. Press A\n when it is done.\n\nSettings, saves and logs live in `switch/project-dam/data/`.\nPC\n\n1. Build the game (Building from source).\n2. Put your ROM in a `data/` folder next to the executable as\n `ge007.ntsc-final.z64`.\n3. Launch it. The first start converts the ROM by itself, as on the Switch.\n4. F10 (controller: Select) opens the options menu.",
+      "editions": "Is this an emulator?\nNo. The game's code is compiled natively for the console or PC, the same way\nthe Perfect Dark PC port works. The N64 hardware is replaced by a small port\nlayer.\nDo I need the game?\nYes. You need a ROM of the US (NTSC-U) version, dumped from a cartridge you own.",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T07:52:43+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/clearmoon247/kyujo-trilogy": {
       "status": "readme_verified",
@@ -3011,7 +3011,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/cznn999/cod-nx": {
       "status": "readme_verified",
@@ -3050,7 +3050,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/delsonazevedo/Super-Mario-Bros.-Remastered-Switch": {
       "status": "readme_verified",
@@ -3195,6 +3195,19 @@
       "overclock_source": "",
       "checked_at": "2026-11-18T20:29:17+00:00"
     },
+    "https://github.com/evilHazzarD/ReHoMM4": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/evilHazzarD/ReHoMM4/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "Open the app. The first time, it installs the game files. Choose one:\nSign in to GOG (not on the Switch). GOG's own sign-in page opens; the app checks that your\n account owns Heroes of Might and Magic IV: Complete and downloads the game (1 GB). Signing in\n with Google, Discord, Steam or Xbox works too. The sign-in is kept only until the download is\n done. Then pick the language you want: GOG's versions are English, French, German, Spanish,",
+      "installation": "Two steps: install the app for your device (below), then open it and let it install the game\nfiles from your GOG copy (First start).\n\nAll files are on the Releases page: open the\nnewest release and, under Assets, download the one for your device. `` in the names\nbelow is the release's number (for example `0.3`; releases before 0.3 named them\n`HeroesIV--…`).\n\n| Device | File |\n|---|---|\n| Mac | `reHoMM4-v-macos-arm64.dmg` (Apple chip, M1 or newer) or `reHoMM4-v-macos-x8664.dmg` (Intel) |\n| iPhone, iPad | `reHoMM4-v-ios.ipa` |\n| Android | `reHoMM4-v-androidarm64.apk` |\n| Windows PC | `reHoMM4-v-windows-x8664.zip` (from 0.4.1) |",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-02T02:19:59+00:00"
+    },
     "https://github.com/fgsfdsfgs/openmw": {
       "status": "readme_verified",
       "readme_url": "https://github.com/fgsfdsfgs/openmw/blob/master/README.md",
@@ -3206,7 +3219,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/gabryboy12-ai/StarCraft64-NX": {
       "status": "readme_verified",
@@ -3323,7 +3336,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T07:52:43+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/iqbalriz/avatar_nx": {
       "status": "readme_verified",
@@ -3453,7 +3466,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T07:52:43+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/iqbalriz/teenytitans_nx": {
       "status": "readme_verified",
@@ -3466,7 +3479,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T07:52:43+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/jackazz86/dethrace-switch-fw21": {
       "status": "readme_verified",
@@ -3572,6 +3585,19 @@
       "overclock_source": "",
       "checked_at": "2026-11-24T22:24:08+00:00"
     },
+    "https://github.com/maafeu/SSX-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/maafeu/SSX-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-02T02:19:59+00:00"
+    },
     "https://github.com/mariob0y/gta3-nx": {
       "status": "readme_verified",
       "readme_url": "https://github.com/mariob0y/gta3-nx/blob/main/README.md",
@@ -3622,7 +3648,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T07:52:43+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/mrOt4/babel-recomp": {
       "status": "readme_verified",
@@ -3649,6 +3675,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-01T01:57:31+00:00"
+    },
+    "https://github.com/neverlless/tsto-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/neverlless/tsto-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "A Switch running Atmosphère.\nAbout 5 GB free on the SD card.\nYour own APK of the game: an arm64 build that carries its content and an offline server inside\n it (the community offline builds of 4.70.x do; 4.70.6 is the tested one). The port takes the\n engine, the assets, the content packs and the server's data tables from that file.",
+      "installation": "1. Download `tsto-nx-.zip` from the latest release\n and unpack it to the root of the SD card. It holds a single file, `switch/tsto-nx/tsto-nx.nro`.\n2. Copy your APK into `/switch/tsto-nx/`, under any name ending in `.apk`.\n3. Start Springfield NX from the homebrew menu opened through a game (hold R while starting\n any installed title), so it runs as an application with the full memory budget. From the album\n applet there is not enough memory.\n\nThe first start unpacks the APK into `/switch/tsto-nx/cache/`. It takes a couple of minutes and\nabout 2.5 GB, once; after that the game starts straight away.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/nzp-team/nzportable": {
       "status": "readme_verified",
@@ -3975,6 +4014,19 @@
       "overclock_source": "",
       "checked_at": "2026-11-23T07:33:29+00:00"
     },
+    "https://github.com/simplePsyduck/AmatuerSurgeon4_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/simplePsyduck/AmatuerSurgeon4_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-02T02:19:59+00:00"
+    },
     "https://github.com/simplePsyduck/CardWars_nx": {
       "status": "readme_verified",
       "readme_url": "https://github.com/simplePsyduck/CardWars_nx/blob/main/README.md",
@@ -4000,6 +4052,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-11-18T20:29:17+00:00"
+    },
+    "https://github.com/simplePsyduck/SoulCalibur_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/simplePsyduck/SoulCalibur_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/simplePsyduck/SuperMarioAllStars-NX": {
       "status": "readme_verified",
@@ -4038,7 +4103,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/souldbminerr/DKC2Recomp-NX": {
       "status": "readme_verified",
@@ -4090,7 +4155,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/the-deshpande/hp2_switch": {
       "status": "readme_verified",
@@ -4285,7 +4350,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/xflipperkast/granny3_nx": {
       "status": "readme_verified",
@@ -4298,7 +4363,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-17T20:52:51+00:00"
+      "checked_at": "2026-12-02T02:19:59+00:00"
     },
     "https://github.com/xflipperkast/granny_nx": {
       "status": "readme_verified",

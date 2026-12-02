@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T01:57:29+00:00",
+    "generated_at": "2026-12-02T02:19:57+00:00",
     "sources": {
-      "SwitchPorts": "367 importados",
-      "HB App Store": "518 importados",
+      "SwitchPorts": "372 importados",
+      "HB App Store": "519 importados",
       "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 66"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
-    "covers_checked_at": "2026-12-01T01:57:29+00:00",
+    "covers_checked_at": "2026-12-02T02:19:58+00:00",
     "covers_resolved": 28,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 951,
+    "unique_records": 957,
     "cover_breakdown": {
       "real_artwork": 28,
-      "homebrew_icons": 516,
-      "nx_flow_illustrations": 407,
-      "visually_covered": 951
+      "homebrew_icons": 517,
+      "nx_flow_illustrations": 412,
+      "visually_covered": 957
     }
   },
   "items": [
@@ -430,6 +430,18 @@
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/simplePsyduck/CardWars_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-a1404891776698",
+      "title": "Amateur Surgeon 4",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "v1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/simplePsyduck/AmatuerSurgeon4_nx",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos."
     },
@@ -876,6 +888,18 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-7dcc7aca4ca12a",
+      "title": "SoulCalibur",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "beta-v1",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/simplePsyduck/SoulCalibur_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-20a3af9d017f4f",
       "title": "Space Hulk",
       "type": "Port",
@@ -884,6 +908,18 @@
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/liartes/spacehulk-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-09c7a0c5b20f3b",
+      "title": "SSX",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "released",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/maafeu/SSX-nx",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos."
     },
@@ -2649,6 +2685,18 @@
       "discussion": "https://gbatemp.net/threads/team-fortress-2-switch-port.682734/"
     },
     {
+      "id": "switchports-c2f23cdd505964",
+      "title": "The Simpsons: Tapped Out",
+      "type": "Port",
+      "platform": "Android 64bit",
+      "version": "v0.1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/neverlless/tsto-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-f83f4c18001662",
       "title": "Ticket to Earth",
       "type": "Port",
@@ -3910,6 +3958,18 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-ff887e80d2c114",
+      "title": "🟢 Heroes of Might and Magic IV",
+      "type": "Port",
+      "platform": "PC",
+      "version": "0.5.3",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/evilHazzarD/ReHoMM4",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-49b755e874a053",
       "title": "Insaniquarium",
       "type": "Port",
@@ -4850,7 +4910,7 @@
       "type": "Homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "0.7.0",
+      "version": "1.0.5",
       "author": "xlanor",
       "url": "https://hb-app.store/switch/Akira",
       "download": "https://switch.cdn.fortheusers.org/zips/Akira.zip",
@@ -5872,7 +5932,7 @@
       "type": "Juego homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "1.2.0",
+      "version": "2.0.0",
       "author": "Slushi",
       "url": "https://hb-app.store/switch/FNFSwitchFunkin",
       "download": "https://switch.cdn.fortheusers.org/zips/FNFSwitchFunkin.zip",
@@ -7645,7 +7705,7 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "v0.1.0-alpha",
+      "version": "0.1.0",
       "author": "tderop",
       "url": "https://hb-app.store/switch/RUNE",
       "download": "https://switch.cdn.fortheusers.org/zips/RUNE.zip",
@@ -8463,6 +8523,20 @@
       "download": "https://switch.cdn.fortheusers.org/zips/SwitchSlide.zip",
       "icon": "https://switch.cdn.fortheusers.org/packages/SwitchSlide/icon.png",
       "description": "Just a very basic edit of switchbrew's simplegfx example and touch-screen example.\\n\\nHow to use a slide rule. (https://www.sliderulemuseum.com/SR_Class/OS-ISRM_SlideRuleSeminar.pdf)\\n\\nIssues:\\nSlowly sliding your finger horizontally across the screen is kinda jittery and makes lining up your calculation a bit of a pain. To counter this, slide at a normal speed and a steep vertical angle. The vertical component of the slide will effectively just get ignored but the small horizontal component will always be accounted for.\\nThe scales won't line up perfectly when slid relative to one another because I only lined up the gradations with the nearest pixel. So for example, the 3.4 line would go at x position 1280*log₁₀(3.4) = 680.293, so I just put it at x coordinate 680. They should all be close enough to the true value that the power of estimation will give you accurate enough results.\\n\\nTake advantage of the power of iteration to get increasingly accurate results. For example, say you w",
+      "status": "Publicado en HB App Store"
+    },
+    {
+      "id": "hbas-switchtrmanager",
+      "title": "SwitchTR Manager",
+      "type": "Utilidad",
+      "platform": "Nintendo Switch",
+      "source": "HB App Store",
+      "version": "1.1.1",
+      "author": "miyqwx",
+      "url": "https://hb-app.store/switch/SwitchTRManager",
+      "download": "https://switch.cdn.fortheusers.org/zips/SwitchTRManager.zip",
+      "icon": "https://switch.cdn.fortheusers.org/packages/SwitchTRManager/icon.png",
+      "description": "[TR] Nintendo Switch'in sistem arayüzünü Türkçe yapar. Ana menü, Sistem Ayarları, hızlı ayarlar ve hata ekranları Türkçe görünür. Uygulama Türkçe yamayı GitHub'dan indirir, konsolunun bölgesini algılayıp uygun paketi (Avrupa/Amerika) kurar ve yeni sürüm çıktığında günceller.\\n- Otomatik ve manuel kurulum\\n- SD karttan internetsiz kurulum\\n- Tek tuşla kaldırma\\n- NAND'e yazmaz, Atmosphère LayeredFS ile çalışır\\nGereksinim: Atmosphère, sistem 20.0.0-23.0.1, sistem dili İngilizce.\\n\\n[EN] Turns the Nintendo Switch system interface Turkish: home menu, System Settings, quick settings and error screens. Downloads the Turkish patch from GitHub, detects your console region, installs the matching package (Europe/Americas) and keeps it updated.\\n- Automatic and manual install\\n- Offline install from SD card\\n- One-tap removal\\n- No NAND writes, uses Atmosphère LayeredFS\\nRequires: Atmosphère, system 20.0.0-23.0.1, system language English.\\n\\nAI use: Co-written with AI. AI also used for: icon/ban",
       "status": "Publicado en HB App Store"
     },
     {
@@ -9899,7 +9973,7 @@
       "type": "Juego homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "build-143",
+      "version": "build-144",
       "author": "thelinkin3000",
       "url": "https://hb-app.store/switch/halo-ce-universal",
       "download": "https://switch.cdn.fortheusers.org/zips/halo-ce-universal.zip",
@@ -11649,7 +11723,7 @@
       "type": "Homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "2.1.0",
+      "version": "2.1.2",
       "author": "o0Zz",
       "url": "https://hb-app.store/switch/syscon1x2024",
       "download": "https://switch.cdn.fortheusers.org/zips/syscon1x2024.zip",
