@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T07:41:01+00:00",
+    "generated_at": "2026-12-05T20:26:58+00:00",
     "sources": {
       "SwitchPorts": "372 importados",
       "HB App Store": "520 importados",
       "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 66"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
-    "covers_checked_at": "2026-12-04T07:53:36+00:00",
+    "covers_checked_at": "2026-12-05T20:26:58+00:00",
     "covers_resolved": 28,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
