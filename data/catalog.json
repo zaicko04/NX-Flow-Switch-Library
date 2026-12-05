@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T20:47:05+00:00",
+    "generated_at": "2026-12-05T07:41:01+00:00",
     "sources": {
       "SwitchPorts": "372 importados",
-      "HB App Store": "519 importados",
+      "HB App Store": "520 importados",
       "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 66"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
@@ -11,12 +11,12 @@
     "covers_resolved": 28,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 957,
+    "unique_records": 958,
     "cover_breakdown": {
       "real_artwork": 28,
-      "homebrew_icons": 517,
+      "homebrew_icons": 518,
       "nx_flow_illustrations": 412,
-      "visually_covered": 957
+      "visually_covered": 958
     }
   },
   "items": [
@@ -5036,7 +5036,7 @@
       "type": "Homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "26.8.18-r1",
+      "version": "26.8.18",
       "author": "3pm",
       "url": "https://hb-app.store/switch/AuroraChatforSwitch",
       "download": "https://switch.cdn.fortheusers.org/zips/AuroraChatforSwitch.zip",
@@ -6114,7 +6114,7 @@
       "type": "Homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "author": "Jonathan8520",
       "url": "https://hb-app.store/switch/FlashNX",
       "download": "https://switch.cdn.fortheusers.org/zips/FlashNX.zip",
@@ -7248,7 +7248,7 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "1.2.1",
+      "version": "1.3.2",
       "author": "ILALEX",
       "url": "https://hb-app.store/switch/NexStatus",
       "download": "https://switch.cdn.fortheusers.org/zips/NexStatus.zip",
@@ -8433,7 +8433,7 @@
       "type": "Juego homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "author": "Rodrigo Ferreira",
       "url": "https://hb-app.store/switch/SwitchHero",
       "download": "https://switch.cdn.fortheusers.org/zips/SwitchHero.zip",
@@ -8783,12 +8783,12 @@
       "type": "Homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "3.3.1",
+      "version": "4.0.0",
       "author": "suchmememanyskill",
       "url": "https://hb-app.store/switch/ThemezerNX",
       "download": "https://switch.cdn.fortheusers.org/zips/ThemezerNX.zip",
       "icon": "https://switch.cdn.fortheusers.org/packages/ThemezerNX/icon.png",
-      "description": "This app downloads themes from https://themezer.net/ and installs them through the NXThemes Installer.\\n\\nYou probably want to have the NXThemes Installer either installed via the Homebrew App Store or as an .nro in the switch folder in order for this app to be able to install themes.\\nYou can also download themes, and they'll be stored in sd:/Themes/ThemezerNX.",
+      "description": "Browse and manage themes, splashes and packs from https://themezer.net, then install them through NXThemes Installer\\n\\nIf NXThemes Installer isn't on your SD card yet, Themezer-NX offers to download it. Downloads are stored in sd:/Themes/ThemezerNX.\\n\\nAI use: Mostly AI-generated",
       "status": "Publicado en HB App Store"
     },
     {
@@ -8853,12 +8853,12 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "1.1.0",
+      "version": "2.0.0-fix",
       "author": "SertAy",
       "url": "https://hb-app.store/switch/TranslateNX",
       "download": "https://switch.cdn.fortheusers.org/zips/TranslateNX.zip",
       "icon": "https://switch.cdn.fortheusers.org/packages/TranslateNX/icon.png",
-      "description": "❗Read the requirements at the bottom❗\\n\\nTranslateNX is a revolutionary real-time translation overlay for the Nintendo Switch. It seamlessly reads text directly from your games and translates it on-the-fly, breaking language barriers without needing any game-specific patches or mods.\\n\\n✨ Features\\nReal-time Translation: Translate on-screen game text instantly.\\nOCR Technology: Directly reads text from the screen, no game mods required.\\nWide Language Support: Supports over 20 languages.\\nPractical Use: Translate quickly without leaving the game using the UltraHand Overlay menu.\\nMultiple Service Options: Supports Google Cloud Vision, OCR.space, DeepL, Google Cloud Translate, and MyMemory.\\n\\n⚠️ Step 1: Critical Prep (Required)\\n\\n1)Requirements: You MUST have nx-ovlloader and Ultrahand-Overlay installed for this app to work!\\n\\n2) To prevent your console from crashing, you must increase the UltraHand memory limit:\\nOpen the UltraHand menu.\\nPress + to open settings, then go to System.",
+      "description": "Standalone real-time in-game translation overlay for Nintendo Switch (no PC/phone needed). Supports 102 languages with universal Unifont + RTL, in-game hotkeys, Smart Live Auto-Translate, 3 display modes, Wi-Fi QR key setup, and a built-in GitHub auto-updater.\n\nRequirements:\n• FW 23.x+ | Atmosphère 1.12.1+\n• Ultrahand 2.5.4+ | nx-ovlloader v2.0.3+\n• Overlay Memory: 10 MB (6 MB works in Classic List mode)",
       "status": "Publicado en HB App Store"
     },
     {
@@ -8993,7 +8993,7 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "2.5.4",
+      "version": "2.6.4",
       "author": "ppkantorski",
       "url": "https://hb-app.store/switch/UltrahandOverlay",
       "download": "https://switch.cdn.fortheusers.org/zips/UltrahandOverlay.zip",
@@ -11387,7 +11387,7 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "iTotalJustice",
       "url": "https://hb-app.store/switch/sphaira",
       "download": "https://switch.cdn.fortheusers.org/zips/sphaira.zip",
@@ -11597,7 +11597,7 @@
       "type": "Homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "2.0.1-fix",
+      "version": "2.0.2",
       "author": "RetroNX Team",
       "url": "https://hb-app.store/switch/sys-clk",
       "download": "https://switch.cdn.fortheusers.org/zips/sys-clk.zip",
@@ -11659,6 +11659,20 @@
       "download": "https://switch.cdn.fortheusers.org/zips/sys-ftpd-light.zip",
       "icon": "https://switch.cdn.fortheusers.org/packages/sys-ftpd-light/icon.png",
       "description": "This is a nintendo-switch sysmodule which runs an ftpd-server in the background (on port 5000 with no auth).\\n\\nThe ftpd is basically copy paste from this ftpd-fork.\\n\\nPut the contents of the sd_card folder in the root of your sd-card or else the sound effects won't work!\\n\\nHotkeys: To help with security while there is are no login credentials, debugging, or otherwise, you can toggle the state of the server using the (+) + (-) + (X) button combination.\\n\\nSound effects from: https://freesound.org/people/jens.enk/sounds/434610/\\nhttps://freesound.org/people/jens.enk/sounds/434611/\\nhttps://freesound.org/people/rhodesmas/sounds/322897/ https://freesound.org/people/rhodesmas/sounds/322895/\\n\\n",
+      "status": "Publicado en HB App Store"
+    },
+    {
+      "id": "hbas-sys-ftpd-next",
+      "title": "sys-ftpd Next",
+      "type": "Utilidad",
+      "platform": "Nintendo Switch",
+      "source": "HB App Store",
+      "version": "1.0.6a",
+      "author": "nyanpasu64",
+      "url": "https://hb-app.store/switch/sys-ftpd-next",
+      "download": "https://switch.cdn.fortheusers.org/zips/sys-ftpd-next.zip",
+      "icon": "https://switch.cdn.fortheusers.org/packages/sys-ftpd-next/icon.png",
+      "description": "Continuation of cathery's sys-ftpd. Fixes crashes from browsing multiple files and folders.\n\nAI use: Human-written.",
       "status": "Publicado en HB App Store"
     },
     {
