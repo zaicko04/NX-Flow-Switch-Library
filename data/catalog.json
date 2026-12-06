@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T07:27:45+00:00",
+    "generated_at": "2026-12-06T20:28:02+00:00",
     "sources": {
       "SwitchPorts": "372 importados",
       "HB App Store": "520 importados",
       "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 66"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
-    "covers_checked_at": "2026-12-05T20:26:58+00:00",
+    "covers_checked_at": "2026-12-06T20:28:02+00:00",
     "covers_resolved": 28,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
@@ -9245,12 +9245,12 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "2.2.1",
+      "version": "2.4.7",
       "author": "acnh-game",
       "url": "https://hb-app.store/switch/acnh-manager",
       "download": "https://switch.cdn.fortheusers.org/zips/acnh-manager.zip",
       "icon": "https://switch.cdn.fortheusers.org/packages/acnh-manager/icon.png",
-      "description": "可从 SD 卡、HTTP 地址或手机/电脑浏览器安装 NSP、NSZ、XCI、XCZ；本应用不托管任何游戏内容。安装受支持的《集合啦!动物森友会》本体或更新后会自动安装 3.0.3 动森 Game Agent，所有文件逐项 SHA-256 校验。\n\nInstalls NSP, NSZ, XCI and XCZ packages from the SD card, an HTTP address or a phone/computer browser; no game content is hosted by this app. Installs the Game Agent for 3.0.3 automatically after a supported game or update, with SHA-256 verification for every file.",
+      "description": "ACNH-Manager 用于安装、更新和管理动森 Game Agent，也可从 SD 卡、网址或手机/电脑浏览器安装游戏包。动森 Game Agent 运行在《集合啦！动物森友会》3.0.3 中，提供聊天码入包、我的设计和岛屿工具等增强功能。本应用不托管游戏内容。\n\nACNH-Manager installs, updates, and manages the Game Agent, and can also install game packages from an SD card, a URL, or a phone or computer browser. The Game Agent runs inside Animal Crossing: New Horizons 3.0.3 and adds chat-code item delivery, My Design, and island tools. This app does not host game content.",
       "status": "Publicado en HB App Store"
     },
     {
