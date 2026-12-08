@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T01:57:01+00:00",
+    "generated_at": "2026-12-08T18:18:34+00:00",
     "port_count": 343,
     "repositories": 341,
     "statuses": {
@@ -12,8 +12,8 @@
       "recommended": 3,
       "optional": 2,
       "not_required": 4,
-      "mentioned": 35,
-      "not_documented": 297
+      "mentioned": 36,
+      "not_documented": 296
     }
   },
   "by_repo": {
@@ -3255,10 +3255,10 @@
       "requirements": "A Switch running custom firmware (Atmosphère) with the Homebrew Menu.\nYour own Mystical Ninja Starring Goemon (USA) dump. It is the only version accepted.\n\n| Check | Value |\n|---|---|\n| Region / serial | USA, `NG5E` |\n| Internal name | `MYSTICAL NINJA` |\n| Compressed dump size | 16 MiB |\n| SHA-256 (`.z64`, big-endian) | `1603be37427a33548857fc3d2e8867ede71121c353fb631b79b44f1d94845d80` |\n| SHA-1 (same `.z64`) | `df8083a54296b8c151917c5333e1c85f014a2a66` |",
       "installation": "",
       "editions": "",
-      "overclock_status": "not_documented",
-      "overclock_notes": "",
+      "overclock_status": "mentioned",
+      "overclock_notes": "NX Options Performance → Clock Profile does not apply Horizon clocks yet. For the game to\nrun well today, use a sys-clk profile (or an\nequivalent clock tool) along these lines:\n\n| Clock | Value |\n|---|---|\n| CPU | 1785 MHz |\n| GPU | 768 MHz |\n| Memory | 1600 MHz |\n\nThose are the clocks I've been using. There is likely headroom to run lower later; but I don't know when I'll be able to do that.",
       "overclock_source": "",
-      "checked_at": "2026-11-24T09:50:59+00:00"
+      "checked_at": "2026-12-08T18:18:34+00:00"
     },
     "https://github.com/hazevauks/dantheman_nx": {
       "status": "readme_verified",
