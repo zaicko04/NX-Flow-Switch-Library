@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:15:13+00:00",
+    "generated_at": "2026-12-10T02:57:56+00:00",
     "sources": {
-      "SwitchPorts": "372 importados",
+      "SwitchPorts": "391 importados",
       "HB App Store": "520 importados",
       "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 66"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
     "covers_checked_at": "2026-12-09T11:15:13+00:00",
-    "covers_resolved": 28,
+    "covers_resolved": 26,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 958,
+    "unique_records": 977,
     "cover_breakdown": {
-      "real_artwork": 28,
+      "real_artwork": 26,
       "homebrew_icons": 518,
-      "nx_flow_illustrations": 412,
-      "visually_covered": 958
+      "nx_flow_illustrations": 433,
+      "visually_covered": 977
     }
   },
   "items": [
@@ -91,7 +91,7 @@
       "title": "🟢 Flycast",
       "type": "Emulador",
       "platform": "Dreamcast",
-      "version": "commit 12a7f18",
+      "version": "commit d023ffa",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://flyinghead.github.io/flycast-builds/",
@@ -104,7 +104,7 @@
       "title": "🟢 Hollycast",
       "type": "Emulador",
       "platform": "Dreamcast",
-      "version": "1.4",
+      "version": "1.4.5",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/nexus382/Hollycast",
@@ -164,11 +164,11 @@
       "discussion": "https://gbatemp.net/threads/release-model2-nx-1-0-experimental-sega-model-2-emulator-for-nintendo-switch-powered-by-mame.685198/"
     },
     {
-      "id": "switchports-fbc93610cb60de",
-      "title": "Supermodel-NX",
+      "id": "switchports-f844daed4e037d",
+      "title": "🟢 Supermodel-NX",
       "type": "Emulador",
       "platform": "MODEL3",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/toniisound/supermodel-nx",
@@ -228,8 +228,8 @@
       "discussion": "https://gbatemp.net/threads/drasticds-emulator-switch-port.683280/"
     },
     {
-      "id": "switchports-f0999da1153b76",
-      "title": "🟢 Dolphin",
+      "id": "switchports-5a78413b737b0b",
+      "title": "Dolphin",
       "type": "Emulador",
       "platform": "GameCube / Wii",
       "version": "1.2.3",
@@ -292,8 +292,20 @@
       "discussion": "https://gbatemp.net/threads/nethersx2-switch-port.683038/"
     },
     {
-      "id": "switchports-ac92b167507bf4",
-      "title": "ARMSX2",
+      "id": "switchports-8860e20614c04f",
+      "title": "🟢 ARMSX2 (NaGaa95)",
+      "type": "Emulador",
+      "platform": "PlayStation 2",
+      "version": "1.0.2",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/NaGaa95/ARMSX2-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-a3918d1a955b32",
+      "title": "ARMSX2 (PalindromicBreadLoaf)",
       "type": "Emulador",
       "platform": "PlayStation 2",
       "version": "3.0.0",
@@ -318,11 +330,11 @@
       "discussion": "https://gbatemp.net/threads/ppsspp-switch-community-build.684008/"
     },
     {
-      "id": "switchports-b022c375527174",
-      "title": "PPSSPP-NX",
+      "id": "switchports-528118d989715e",
+      "title": "🟢 PPSSPP-NX",
       "type": "Emulador",
       "platform": "PSP",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ppsspp-nx",
@@ -331,8 +343,8 @@
       "discussion": "https://gbatemp.net/threads/ppsspp-nx.684504/"
     },
     {
-      "id": "switchports-f5d27c210d01ae",
-      "title": "🟢 MKXP-Z-NX",
+      "id": "switchports-4a4d72447908a5",
+      "title": "MKXP-Z-NX",
       "type": "Emulador",
       "platform": "RPG Maker",
       "version": "1.1.0",
@@ -374,7 +386,7 @@
       "title": "🟢 Vita3K",
       "type": "Emulador",
       "platform": "PS Vita",
-      "version": "1.4.3",
+      "version": "1.5.1",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/Vita3K-nx",
@@ -396,8 +408,8 @@
       "discussion": "https://gbatemp.net/threads/d-smile-nx-a-v-smile-emulator.684197/"
     },
     {
-      "id": "switchports-78be30b8eccff6",
-      "title": "🟢 Cemu",
+      "id": "switchports-5e290feb311b58",
+      "title": "Cemu",
       "type": "Emulador",
       "platform": "WIIU",
       "version": "1.3.4",
@@ -426,12 +438,26 @@
       "title": "🟢 Adventure Time: Card Wars",
       "type": "Port",
       "platform": "Android 32bit",
-      "version": "1.1",
+      "version": "1.2",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/simplePsyduck/CardWars_nx",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/adventure-time-card-wars-card-wars-kingdom-for-nintendo-switch.687226/"
+    },
+    {
+      "id": "switchports-ab77576229f499",
+      "title": "🟢 Adventure Time: Card Wars Kingdom",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/simplePsyduck/cwkingdom_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/adventure-time-card-wars-card-wars-kingdom-for-nintendo-switch.687226/"
     },
     {
       "id": "switchports-a1404891776698",
@@ -471,6 +497,30 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-14d1aee862fd41",
+      "title": "🟢 Angry Birds Rio",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/aks796/abrio_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-aa3aef207d035a",
+      "title": "🟢 Angry Birds Seasons",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/aks796/abseasons_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-b1bba3390c14c8",
       "title": "Angry Birds Space HD",
       "type": "Port",
@@ -479,6 +529,18 @@
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/aks796/abspace_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-ef12d1cc860d70",
+      "title": "🟢 Angry Birds: Star Wars",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/aks796/abstarwars_nx",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos."
     },
@@ -551,6 +613,18 @@
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/iqbalriz/assassinscreed_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-7c2df7b6122758",
+      "title": "🟢 Brothers in Arms 2: Global Front HD",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/mzy1996/bia2_nx",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos."
     },
@@ -639,8 +713,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-c5bac9e266d065",
-      "title": "🟢 Dungeon Hunter",
+      "id": "switchports-3fede507feb72c",
+      "title": "Dungeon Hunter",
       "type": "Port",
       "platform": "Android 32bit",
       "version": "0.1.0",
@@ -651,8 +725,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-5a53be52766b1b",
-      "title": "🟢 Dungeon Hunter 2",
+      "id": "switchports-d71dbc1f2f5983",
+      "title": "Dungeon Hunter 2",
       "type": "Port",
       "platform": "Android 32bit",
       "version": "0.1.0",
@@ -687,8 +761,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-dcfdefc72c8117",
-      "title": "🟢 Gangstar: Miami Vindication",
+      "id": "switchports-97c0e014e07925",
+      "title": "Gangstar: Miami Vindication",
       "type": "Port",
       "platform": "Android 32bit",
       "version": "0.1.0",
@@ -699,8 +773,32 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-18ab4c7557153b",
-      "title": "🟢 James Cameron's Avatar",
+      "id": "switchports-11cde647582cf1",
+      "title": "🟢 Gangstar: West Coast Hustle",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "0.1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/iqbalriz/gangstarwch_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-cebc227cce2d98",
+      "title": "🟢 Hero of Sparta",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "0.1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/iqbalriz/heroofsparta_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-5b5d354e8cff4b",
+      "title": "James Cameron's Avatar",
       "type": "Port",
       "platform": "Android 32bit",
       "version": "0.1.0",
@@ -735,8 +833,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-c61cb4d2b8fe03",
-      "title": "🟢 Modern Combat: Sandstorm",
+      "id": "switchports-a98e478700bb25",
+      "title": "Modern Combat: Sandstorm",
       "type": "Port",
       "platform": "Android 32bit",
       "version": "0.1.0",
@@ -747,8 +845,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-1bb9b8b29adc51",
-      "title": "🟢 Modern Combat 2: Black Pegasus",
+      "id": "switchports-638c490efe5364",
+      "title": "Modern Combat 2: Black Pegasus",
       "type": "Port",
       "platform": "Android 32bit",
       "version": "1.0.0",
@@ -803,6 +901,18 @@
       "verification": "Confirmado en README del port Android; consultar la sección How to install para rutas y pasos vigentes."
     },
     {
+      "id": "switchports-790580912b0eeb",
+      "title": "🟢 N.O.V.A. - Near Orbit Vanguard Alliance",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/mzy1996/nova_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-eb1c14d2f9040c",
       "title": "N.O.V.A. 3: Near Orbit Vanguard Alliance",
       "type": "Port",
@@ -816,8 +926,8 @@
       "discussion": "https://gbatemp.net/threads/n-o-v-a-3-switch-port.685264/"
     },
     {
-      "id": "switchports-1bbcc49c7b88db",
-      "title": "🟢 Pivvot",
+      "id": "switchports-d6433383491411",
+      "title": "Pivvot",
       "type": "Port",
       "platform": "Android 32bit",
       "version": "0.9.0",
@@ -836,6 +946,18 @@
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/aks796/pvz_touch_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-eb2a4909042e8a",
+      "title": "🟢 Rainbow Six: Shadow Vanguard",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0.1",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos."
     },
@@ -984,6 +1106,18 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-9b293ee77bb3ff",
+      "title": "🟢 Tom Clancy's H.A.W.X HD",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "0.1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/iqbalriz/hawx_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-66aa1f80e27c7c",
       "title": "Ultimate Spider-man: Total Mayhem",
       "type": "Port",
@@ -997,11 +1131,24 @@
       "discussion": "https://gbatemp.net/threads/ultimate-spider-man-total-mayhem-switch-port.685255/"
     },
     {
-      "id": "switchports-f7a7b6bc67ff8b",
-      "title": "Adventures of Mana",
+      "id": "switchports-8a723f0b4c56ba",
+      "title": "🟢 Vector",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "0.7.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/harrysof/VectorNX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/vector-classic-experimental-switch-port.687278/"
+    },
+    {
+      "id": "switchports-8179569069bf63",
+      "title": "🟢 Adventures of Mana",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/aom_nx",
@@ -1010,8 +1157,8 @@
       "discussion": "https://gbatemp.net/threads/adventures-of-mana-switch-port.682785/"
     },
     {
-      "id": "switchports-c6c32d2629406f",
-      "title": "🟢 Afro Samurai",
+      "id": "switchports-4d2b48def67f5b",
+      "title": "Afro Samurai",
       "type": "Port",
       "platform": "Android 64bit",
       "version": "0.1.2",
@@ -1022,11 +1169,11 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-161304066e2ca3",
-      "title": "After Burner Climax",
+      "id": "switchports-f85209c31028ca",
+      "title": "🟢 After Burner Climax",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/abc_nx",
@@ -1286,11 +1433,11 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-63159ef96e19c6",
-      "title": "Castle of Illusion",
+      "id": "switchports-c22996133d8130",
+      "title": "🟢 Castle of Illusion",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/coi_nx",
@@ -1299,11 +1446,11 @@
       "discussion": "https://gbatemp.net/threads/castle-of-illusion-switch-port.682811/"
     },
     {
-      "id": "switchports-8c30152ed39848",
-      "title": "Castlevania Symphony of the Night",
+      "id": "switchports-bd8905662f603a",
+      "title": "🟢 Castlevania Symphony of the Night",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/sotn_nx",
@@ -1325,11 +1472,11 @@
       "discussion": "https://gbatemp.net/threads/chaos-rings-iii-switch-port.682597/"
     },
     {
-      "id": "switchports-a95d19d442e62f",
-      "title": "Chrono Trigger",
+      "id": "switchports-24ac5e2b22c25e",
+      "title": "🟢 Chrono Trigger",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ct_nx",
@@ -1364,11 +1511,11 @@
       "discussion": "https://gbatemp.net/threads/color-sheep-switch-port.683025/"
     },
     {
-      "id": "switchports-912826b282b626",
-      "title": "Counter Strike Source",
+      "id": "switchports-38f15502f73034",
+      "title": "🟢 Counter Strike Source",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/css_nx",
@@ -1390,11 +1537,11 @@
       "discussion": "https://gbatemp.net/threads/crazy-taxi-port.683085/"
     },
     {
-      "id": "switchports-6170b5ddbc1933",
-      "title": "Cut the Rope",
+      "id": "switchports-6fdb40c0844b7e",
+      "title": "🟢 Cut the Rope",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ctr_nx",
@@ -1402,11 +1549,11 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-71588e756b53d0",
-      "title": "Cut the Rope 2",
+      "id": "switchports-148cae395ff0b4",
+      "title": "🟢 Cut the Rope 2",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ctr2_nx",
@@ -1566,11 +1713,11 @@
       "discussion": "https://gbatemp.net/threads/far-cry-1-nintendo-switch-port.684771/"
     },
     {
-      "id": "switchports-f1d91809a7379e",
-      "title": "Final Fantasy Dimensions",
+      "id": "switchports-24537f32bd12ca",
+      "title": "🟢 Final Fantasy Dimensions",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ffd_nx",
@@ -1579,11 +1726,11 @@
       "discussion": "https://gbatemp.net/threads/final-fantasy-dimensions-switch-port.682781/"
     },
     {
-      "id": "switchports-9fe09248443e2d",
-      "title": "Final Fantasy Dimension II",
+      "id": "switchports-a6c0adfa7549d4",
+      "title": "🟢 Final Fantasy Dimension II",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ffd2_nx",
@@ -1592,11 +1739,11 @@
       "discussion": "https://gbatemp.net/threads/final-fantasy-dimensions-ii-switch-port.683067/"
     },
     {
-      "id": "switchports-a92e3f0e50f665",
-      "title": "Final Fantasy III 3D Remake",
+      "id": "switchports-2d00517951c3db",
+      "title": "🟢 Final Fantasy III 3D Remake",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ff3_3d_nx",
@@ -1605,11 +1752,11 @@
       "discussion": "https://gbatemp.net/threads/final-fantasy-iii-3d-remake-switch-port.682660/"
     },
     {
-      "id": "switchports-9e09739e9efaca",
-      "title": "Final Fantasy IV 3D Remake (NaGaa95)",
+      "id": "switchports-e36211ac3a3a94",
+      "title": "🟢 Final Fantasy IV 3D Remake (NaGaa95)",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ff4_3d_nx",
@@ -1631,11 +1778,11 @@
       "discussion": "https://gbatemp.net/threads/final-fantasy-iv-3d-remake-switch-port.683136/"
     },
     {
-      "id": "switchports-5abd37a79f12c6",
-      "title": "Final Fantasy IV The After Years",
+      "id": "switchports-be5980386790d0",
+      "title": "🟢 Final Fantasy IV The After Years",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ff4tay_nx",
@@ -1720,11 +1867,11 @@
       "discussion": "https://gbatemp.net/threads/gta-3-mobile-switch-port.683969/#post-10900135"
     },
     {
-      "id": "switchports-8a91727cb3b2b8",
-      "title": "Grand Theft Auto Chinatown Wars",
+      "id": "switchports-ea9e09a2dfc4ba",
+      "title": "🟢 Grand Theft Auto Chinatown Wars",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/gtactw_nx",
@@ -1798,11 +1945,11 @@
       "discussion": "https://gbatemp.net/threads/granny-1-2-and-3-switch-port.686577/"
     },
     {
-      "id": "switchports-ceda838c5cc09f",
-      "title": "Half Life 2",
+      "id": "switchports-2836f1d2e40c6a",
+      "title": "🟢 Half Life 2",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/hl2_nx",
@@ -1977,11 +2124,11 @@
       "discussion": "https://gbatemp.net/threads/lego-batman-3-beyond-gotham-switch-port.682841/"
     },
     {
-      "id": "switchports-3a24a6808eee6d",
-      "title": "LEGO Ninjago Shadow of Ronin",
+      "id": "switchports-c8df714874ddcd",
+      "title": "🟢 LEGO Ninjago Shadow of Ronin",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/lnsor_nx",
@@ -2028,11 +2175,11 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-85e1f7575d3539",
-      "title": "Max Payne",
+      "id": "switchports-cad775c1fa278c",
+      "title": "🟢 Max Payne",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/max_nx_v2.1.131",
@@ -2255,11 +2402,11 @@
       "discussion": "https://gbatemp.net/threads/plants-vs-zombies-2-switch-port.683717/"
     },
     {
-      "id": "switchports-2e3f50ef07ae35",
-      "title": "Plants vs. Zombies 2: Reflourished",
+      "id": "switchports-9f631141826856",
+      "title": "🟢 Plants vs. Zombies 2: Reflourished",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.0",
+      "version": "1.2.2",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/xflipperkast/PVZ2RF_NX",
@@ -2319,11 +2466,11 @@
       "discussion": "https://gbatemp.net/threads/pou-switch-port.683953/"
     },
     {
-      "id": "switchports-1bdde52cb3d4bc",
-      "title": "Professor Layton Curious Village HD",
+      "id": "switchports-4f0fddef1145ee",
+      "title": "🟢 Professor Layton Curious Village HD",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/layton_nx",
@@ -2332,11 +2479,11 @@
       "discussion": "https://gbatemp.net/threads/professor-layton-curious-village-hd-switch-port.682435/"
     },
     {
-      "id": "switchports-f6b3c91a491223",
-      "title": "Professor Layton Lost Hope HD",
+      "id": "switchports-845494a102e07f",
+      "title": "🟢 Professor Layton Lost Hope HD",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/layton3_nx",
@@ -2345,11 +2492,11 @@
       "discussion": "https://gbatemp.net/threads/professor-layton-lost-future-hd-switch-port.682462/"
     },
     {
-      "id": "switchports-8c4fa4766d61c0",
-      "title": "Professor Layton Pandora's Box HD",
+      "id": "switchports-1c83f8f4582a4e",
+      "title": "🟢 Professor Layton Pandora's Box HD",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/layton2_nx",
@@ -2473,8 +2620,8 @@
       "discussion": "https://gbatemp.net/threads/sonic-dash-sonic-dash-2-sonic-boom-switch-port.684613/"
     },
     {
-      "id": "switchports-4ee77fb133cf30",
-      "title": "🟢 Sonic Dream Team (aks796)",
+      "id": "switchports-8be5903b1a235c",
+      "title": "Sonic Dream Team (aks796)",
       "type": "Port",
       "platform": "Android 64bit",
       "version": "1.0.2",
@@ -2659,11 +2806,11 @@
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/page-3#post-10885621"
     },
     {
-      "id": "switchports-763200705415ea",
-      "title": "Swordigo",
+      "id": "switchports-6ebe0525b1df13",
+      "title": "🟢 Swordigo",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/swordigo_nx",
@@ -2672,11 +2819,11 @@
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/#post-10883678"
     },
     {
-      "id": "switchports-dd273a3b6430a8",
-      "title": "Team Fortress 2 ReClassic",
+      "id": "switchports-eeced071abe103",
+      "title": "🟢 Team Fortress 2 ReClassic",
       "type": "Port",
       "platform": "Android 64bit",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/tf2_nx",
@@ -2881,7 +3028,7 @@
       "title": "🟢 Outrunners",
       "type": "Port",
       "platform": "Arcade",
-      "version": "1.4.2",
+      "version": "1.4.4",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/cheviman/outrunners-port",
@@ -2929,8 +3076,8 @@
       "discussion": "https://gbatemp.net/threads/sonic-the-fighters-switch-port.685251/"
     },
     {
-      "id": "switchports-895f0867694446",
-      "title": "🟢 Teenage Mutant Ninja Turtles",
+      "id": "switchports-5ce01496072385",
+      "title": "Teenage Mutant Ninja Turtles",
       "type": "Port",
       "platform": "Arcade",
       "version": "1.1.2",
@@ -2938,16 +3085,14 @@
       "source": "SwitchPorts",
       "url": "https://github.com/cheviman/tmnt-port",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos.",
-      "cover": "https://thumbnails.libretro.com/MAME/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20%28PlayChoice-10%29.png",
-      "cover_source": "Libretro thumbnails"
+      "description": "Revisa la fuente original y sus requisitos."
     },
     {
       "id": "switchports-772d330f2f407b",
       "title": "🟢 The Simpsons (cheviman)",
       "type": "Port",
       "platform": "Arcade",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/cheviman/simpsons-port",
@@ -2994,6 +3139,31 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-e2c22a331461a8",
+      "title": "🟢 The Legend of Zelda: Phantom Hourglass",
+      "type": "Port",
+      "platform": "Nintendo DS",
+      "version": "0.2.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/Eladerino/phantom-tracks-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-473e2c8a9380c2",
+      "title": "🟢 Mario Kart DS",
+      "type": "Port",
+      "platform": "Nintendo DS",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/xflipperkast/MKDS_RE_NX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/"
+    },
+    {
       "id": "switchports-47d97c33489b57",
       "title": "Metroid Prime: Hunters",
       "type": "Port",
@@ -3008,8 +3178,8 @@
       "cover_source": "Libretro thumbnails"
     },
     {
-      "id": "switchports-9a416b370fa71a",
-      "title": "🟢 Sonic Rush",
+      "id": "switchports-bb9fd8e27cc1b6",
+      "title": "Sonic Rush",
       "type": "Port",
       "platform": "Nintendo DS",
       "version": "0.5.0",
@@ -3130,18 +3300,6 @@
       "cover_source": "Libretro thumbnails"
     },
     {
-      "id": "switchports-ebd93042d7b67d",
-      "title": "GoldenEye 007",
-      "type": "Port",
-      "platform": "Nintendo 64",
-      "version": "0.4.0",
-      "updated": "",
-      "source": "SwitchPorts",
-      "url": "https://github.com/christphe/project-dam-nx",
-      "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
-    },
-    {
       "id": "switchports-456e86780cbc6c",
       "title": "The Legend of Zelda: Majora's Mask (YoshiCrystal9)",
       "type": "Port",
@@ -3157,26 +3315,24 @@
       "cover_source": "Libretro thumbnails"
     },
     {
-      "id": "switchports-b42a2157fe743c",
-      "title": "The Legend of Zelda: Majora's Mask (reflex909)",
+      "id": "switchports-77aaa457ebd47d",
+      "title": "🟢 The Legend of Zelda: Majora's Mask (reflex909)",
       "type": "Port",
       "platform": "Nintendo 64",
-      "version": "5.0.1 v3",
+      "version": "5.0.1 v6",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/reflex909/2ship2harkinian-Switch",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/",
-      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Majora%27s%20Mask%20%28USA%29.png",
-      "cover_source": "Libretro thumbnails"
+      "discussion": "https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/"
     },
     {
-      "id": "switchports-5072e255606783",
-      "title": "The Legened of Zelda: Ocarina of Time",
+      "id": "switchports-3ff79c9fa36b87",
+      "title": "🟢 The Legened of Zelda: Ocarina of Time",
       "type": "Port",
       "platform": "Nintendo 64",
-      "version": "9.3.1-nx3",
+      "version": "9.3.2-nx1",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/timschneeb/Shipwright-Switch/",
@@ -3218,7 +3374,7 @@
       "title": "🟢 Mystical Ninja Starring Goemon",
       "type": "Port",
       "platform": "Nintendo 64",
-      "version": "1.1.1-alpha.1",
+      "version": "1.3.1-alpha.1",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/guiwege/goemon64recomp-nx",
@@ -3269,8 +3425,8 @@
       "cover_source": "Libretro thumbnails"
     },
     {
-      "id": "switchports-bc0c368b6d7ccc",
-      "title": "🟢 Pokémon Stadium Trilogy",
+      "id": "switchports-0d4aba5153083c",
+      "title": "Pokémon Stadium Trilogy",
       "type": "Port",
       "platform": "Nintendo 64",
       "version": "1.0.0",
@@ -3282,8 +3438,8 @@
       "discussion": "https://gbatemp.net/threads/release-pokemon-stadium-trilogy-switch-port.686992/"
     },
     {
-      "id": "switchports-c51572447ee84d",
-      "title": "🟢 Snowboard Kids 2",
+      "id": "switchports-20c87746b8eb76",
+      "title": "Snowboard Kids 2",
       "type": "Port",
       "platform": "Nintendo 64",
       "version": "1.2.0",
@@ -3439,8 +3595,8 @@
       "cover_source": "Libretro thumbnails"
     },
     {
-      "id": "switchports-a917fbedcc103b",
-      "title": "🟢 Donkey Kong Country 2",
+      "id": "switchports-26ac9a330c0c9b",
+      "title": "Donkey Kong Country 2",
       "type": "Port",
       "platform": "Super Nintendo",
       "version": "0.0.5.1-NX",
@@ -3452,8 +3608,8 @@
       "discussion": "https://gbatemp.net/threads/donkey-kong-country-trilogy-port-16-9-widescreen-2-player-support.684319/"
     },
     {
-      "id": "switchports-b6ae9cb6a3162d",
-      "title": "🟢 Donkey Kong Country 3 (souldbminerr)",
+      "id": "switchports-0a847e64bc528b",
+      "title": "Donkey Kong Country 3 (souldbminerr)",
       "type": "Port",
       "platform": "Super Nintendo",
       "version": "0.0.5.1-NX1",
@@ -3491,8 +3647,8 @@
       "cover_source": "Libretro thumbnails"
     },
     {
-      "id": "switchports-efdcb7616fa463",
-      "title": "🟢 Illusion of Gaia",
+      "id": "switchports-88316cffcb285c",
+      "title": "Illusion of Gaia",
       "type": "Port",
       "platform": "Super Nintendo",
       "version": "1.0.1",
@@ -3531,6 +3687,18 @@
       "discussion": "https://gbatemp.net/threads/megaman-x-recomp-nx.685184/"
     },
     {
+      "id": "switchports-a7363e917bb4b7",
+      "title": "🟢 Secret of Evermore",
+      "type": "Port",
+      "platform": "Super Nintendo",
+      "version": "1.1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/Thorhax/SecretOfEvermore-NX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-69176aae48f0a0",
       "title": "Starfox",
       "type": "Port",
@@ -3559,11 +3727,11 @@
       "discussion": "https://gbatemp.net/threads/super-mario-all-stars-for-nintendo-switch-true-widescreen-co-op-multiplayer-msu-1-support-cheats-achievements-more.686444/"
     },
     {
-      "id": "switchports-c365756b58c718",
-      "title": "Super Mario World",
+      "id": "switchports-75f1714e577bda",
+      "title": "🟢 Super Mario World",
       "type": "Port",
       "platform": "Super Nintendo",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://gitlab.com/wiredlainn/wide-snes-NX",
@@ -3585,11 +3753,23 @@
       "discussion": "https://gbatemp.net/threads/0-a-d-switch-port-rts-in-horizon-os.682759/"
     },
     {
-      "id": "switchports-c51264bb41c8f9",
-      "title": "Age of Empires II: The Age of Kings",
+      "id": "switchports-dd638c55707f09",
+      "title": "🟢 9Dragons",
       "type": "Port",
       "platform": "PC",
-      "version": "0.7.0 prerelease",
+      "version": "1.0.3",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/BanhMi93P/9dragons-nx/blob/main/README.en.md",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-88222e2a435048",
+      "title": "🟢 Age of Empires II: The Age of Kings",
+      "type": "Port",
+      "platform": "PC",
+      "version": "0.7.1 prerelease",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/Zaydme/openaok",
@@ -3623,11 +3803,35 @@
       "discussion": "https://gbatemp.net/threads/atomic-bomberman-for-switch.685994/"
     },
     {
-      "id": "switchports-28f419098a0d89",
-      "title": "The Binding of Isaac: Repentance+",
+      "id": "switchports-88b66ca6ab29bd",
+      "title": "🟢 Barnyard",
       "type": "Port",
       "platform": "PC",
-      "version": "0.1.0",
+      "version": "0.90.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/JohnJames29/Barnyard-NX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-44c64bca660e49",
+      "title": "🟢 Beat Banger",
+      "type": "Port",
+      "platform": "PC",
+      "version": "7.4.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/Bizzerowasnotavailable/beatbanger-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-cd06bb3bda90a8",
+      "title": "🟢 The Binding of Isaac: Repentance+",
+      "type": "Port",
+      "platform": "PC",
+      "version": "0.2.5",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/antoniotorres02/isaac-switch-native",
@@ -3649,11 +3853,23 @@
       "discussion": "https://gbatemp.net/threads/release-openblack-for-switch-black-white-2001-on-nintendo-switch.685558/"
     },
     {
-      "id": "switchports-4c9757b123e0f5",
-      "title": "Call of Duty - Black Ops",
+      "id": "switchports-9082efbbddd235",
+      "title": "🟢 Buckshot Roulette",
       "type": "Port",
       "platform": "PC",
-      "version": "1.1.0",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/HolyJoey/buckshot-roulette-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-fe7894d79f2044",
+      "title": "🟢 Call of Duty - Black Ops",
+      "type": "Port",
+      "platform": "PC",
+      "version": "1.1.1",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/HDErick/OpenBLOPS-NX",
@@ -3665,7 +3881,7 @@
       "title": "🟢 Call of Duty - Black Ops II",
       "type": "Port",
       "platform": "PC",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/HDErick/BO2-Requiem-NX",
@@ -3909,8 +4125,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-dfdc1cde09e442",
-      "title": "🟢 Half Life",
+      "id": "switchports-6ec30094051654",
+      "title": "Half Life",
       "type": "Port",
       "platform": "PC",
       "version": "4261",
@@ -3962,7 +4178,7 @@
       "title": "🟢 Heroes of Might and Magic IV",
       "type": "Port",
       "platform": "PC",
-      "version": "0.5.3",
+      "version": "0.5.7",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/evilHazzarD/ReHoMM4",
@@ -4146,7 +4362,7 @@
       "title": "🟢 Minecraft Rust (JohnUzoka)",
       "type": "Port",
       "platform": "PC",
-      "version": "0.3.1",
+      "version": "0.3.5",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/JohnUzoka/horizon-nx",
@@ -4154,8 +4370,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-5cf7c26a5802fb",
-      "title": "🟢 Minecraft Rust (KoHaku743)",
+      "id": "switchports-6b95568b21fea3",
+      "title": "Minecraft Rust (KoHaku743)",
       "type": "Port",
       "platform": "PC",
       "version": "2.2.2",
@@ -4205,11 +4421,11 @@
       "discussion": "https://gbatemp.net/threads/preliminary-list-of-updated-homebrew-apps-and-tools-for-fw-21-0-0-ams-1-10-0-please-add-your-findings.677217/post-10907101"
     },
     {
-      "id": "switchports-b4ee590dfed773",
-      "title": "Outrun 2006: Coast 2 Coast",
+      "id": "switchports-bb9b9b43698981",
+      "title": "🟢 Outrun 2006: Coast 2 Coast",
       "type": "Port",
       "platform": "PC",
-      "version": "test-1",
+      "version": "0.9",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/r4dius/outrun2-decomp",
@@ -4230,8 +4446,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-d67ca6aab4a74f",
-      "title": "🟢 Plants Vs. Zombies: DLC Edition",
+      "id": "switchports-a3de1aa8aaeaa3",
+      "title": "Plants Vs. Zombies: DLC Edition",
       "type": "Port",
       "platform": "PC",
       "version": "beta-2.5.3",
@@ -4267,8 +4483,8 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-8e83fee2637301",
-      "title": "🟢 Psychonauts (i3sey)",
+      "id": "switchports-6211648663505b",
+      "title": "Psychonauts (i3sey)",
       "type": "Port",
       "platform": "PC",
       "version": "0.2.0 prerelease",
@@ -4283,7 +4499,7 @@
       "title": "🟢 Psychonauts (Ligux01)",
       "type": "Port",
       "platform": "PC",
-      "version": "0.5.2",
+      "version": "0.5.6",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/Ligux01/Psychonauts-nx",
@@ -4490,6 +4706,19 @@
       "discussion": "https://gbatemp.net/threads/release-super-mario-war-nx-v1-0-0-native-switch-port-4-player-local-60-fps.685705/"
     },
     {
+      "id": "switchports-0dafb252d219ab",
+      "title": "🟢 Syobon Action",
+      "type": "Port",
+      "platform": "PC",
+      "version": "1.0.2",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/doggywatty/OpenSyobonNX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/release-opensyobonnx-open-syobon-action-a-k-a-cat-mario-for-nintendo-switch.687317/"
+    },
+    {
       "id": "switchports-1470b3e325e0ee",
       "title": "Terraria (+ Mod Loader)",
       "type": "Port",
@@ -4619,8 +4848,8 @@
       "discussion": "https://gbatemp.net/threads/touhou-project-on-switch-all-ports-in-one-place.684850/"
     },
     {
-      "id": "switchports-9bfb49f430df65",
-      "title": "🟢 Touhou 17: Wily Beast and Weakest Creature",
+      "id": "switchports-70c801ce4d0dd2",
+      "title": "Touhou 17: Wily Beast and Weakest Creature",
       "type": "Port",
       "platform": "PC",
       "version": "v1.00b-r1",
@@ -4632,8 +4861,8 @@
       "discussion": "https://gbatemp.net/threads/touhou-project-on-switch-all-ports-in-one-place.684850/"
     },
     {
-      "id": "switchports-4641ca5f9e471e",
-      "title": "🟢 Touhou 20: Fossilized Wonders",
+      "id": "switchports-69855ba1365e34",
+      "title": "Touhou 20: Fossilized Wonders",
       "type": "Port",
       "platform": "PC",
       "version": "v1.00a-r1",

@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:15:15+00:00",
-    "port_count": 343,
-    "repositories": 341,
+    "generated_at": "2026-12-10T02:57:57+00:00",
+    "port_count": 361,
+    "repositories": 359,
     "statuses": {
-      "readme_verified": 341
+      "readme_verified": 359
     },
     "note": "Overclock details come from the authors; mentions are not evidence it is necessary.",
     "overclock_statuses": {
       "required": 0,
       "recommended": 3,
       "optional": 2,
-      "not_required": 4,
-      "mentioned": 36,
-      "not_documented": 296
+      "not_required": 7,
+      "mentioned": 37,
+      "not_documented": 310
     }
   },
   "by_repo": {
@@ -186,6 +186,19 @@
       "overclock_source": "",
       "checked_at": "2026-12-01T01:57:31+00:00"
     },
+    "https://github.com/BanhMi93P/9dragons-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/BanhMi93P/9dragons-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "Tiếng Việt | English",
+      "requirements": "",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
     "https://github.com/BirdSentinel/rvgl-for-switch": {
       "status": "readme_verified",
       "readme_url": "https://github.com/BirdSentinel/rvgl-for-switch/blob/master/README.md",
@@ -198,6 +211,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
+    },
+    "https://github.com/Bizzerowasnotavailable/beatbanger-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/Bizzerowasnotavailable/beatbanger-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "Beat Banger NX\n\n A native Nintendo Switch remake of Beat Banger, written in C99 with SDL2.",
+      "requirements": "The NRO looks in exactly one place:\n\nAccepted layouts inside it:\n\nThe boot log is written to `sdmc:/switch/beatbanger-nx.log` and lists every path\nthat was probed.\n\nSettings, unlock progress, achievements and rank live in\n`sdmc:/switch/beatbanger-nx.txt`. The file is rewritten whenever something\nchanges; delete it to reset everything.",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
     },
     "https://github.com/ChanseyIsTheBest/MBHaxe-Switch": {
       "status": "readme_verified",
@@ -901,6 +927,19 @@
       "overclock_source": "",
       "checked_at": "2026-12-08T01:57:01+00:00"
     },
+    "https://github.com/Eladerino/phantom-tracks-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/Eladerino/phantom-tracks-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "You need a modded Switch running Atmosphère, and your own clean USA\ndump of Phantom Hourglass. Supported dumps are listed by SHA-1 in\nthe upstream documentation this README links below.\n\n1. Copy the build into `sdmc:/switch/ph-recomp/` (layout below).\n2. Put your dump at `sdmc:/switch/ph-recomp/rom/azee.nds`, that\n exact file name. The name is the game's own header code: AZEE is\n the USA release of Phantom Hourglass (AZEP is Europe). The loader\n keeps and looks up the ROM by that code, so the file name doubles\n as the region check. The code can fall back to `rom/azep.nds`\n when `azee.nds` is absent, but that path has never been booted on",
+      "editions": "",
+      "overclock_status": "not_required",
+      "overclock_notes": "What runs on Switch today: Phantom Hourglass, at a full 60 fps at 1x and 2x internal resolution at stock clocks (v0.2.0). Spirit Tracks is part of the upstream project and of this repo's scope, but there\nclocks (1020/384/1331 MHz): the forwarder title (`054918A52C8D1000`) is not in any sys-clk boost list, so no overclock applies.\n(`054918A52C8D1000`) is not in any sys-clk boost list, so no overclock applies.\nMeasured on a real Switch at stock clocks, as medians over long captured sessions on the Mercay Island gameplay route. The frame",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
     "https://github.com/Electr0Whale/nx-yumenikki": {
       "status": "readme_verified",
       "readme_url": "https://github.com/Electr0Whale/nx-yumenikki/blob/main/README.md",
@@ -1044,6 +1083,19 @@
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
     },
+    "https://github.com/HolyJoey/buckshot-roulette-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/HolyJoey/buckshot-roulette-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "1. Open the builder website on your PC or Steam Deck.\n2. Pick your game file (Steam: right-click Buckshot Roulette > Manage > Browse local files). The site builds one zip\n with everything, in your browser; nothing is uploaded.\n3. Extract the zip to the root of your SD card. This creates `sdmc:/switch/buckshotroulette/`.\n4. Launch Buckshot Roulette from the homebrew menu, opened through a game (hold R while starting any game).\n The first start shows \"Preparing shaders\" for about 2 minutes; later starts skip it. It runs once more\n after you install a new version.",
+      "editions": "",
+      "overclock_status": "not_required",
+      "overclock_notes": "Compatibility renderer drawn straight through the Switch's own GPU API, with shaders compiled on the console. Measured at about 1 GHz CPU and 300 MHz GPU (handheld stock clocks, no overclock), it runs at full 3D resolution around 50-60 fps in most of the game with the frame-rate lock off; the default 30 fps lock keeps it\nresolution around 50-60 fps in most of the game with the frame-rate lock off; the default 30 fps lock keeps it perfectly steady. Docked or overclocked consoles run faster: with higher clocks the single-player table should probably reach 60 fps.",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
     "https://github.com/Holymagi/Super3DXPlus-NX": {
       "status": "readme_verified",
       "readme_url": "https://github.com/Holymagi/Super3DXPlus-NX/blob/main/README.md",
@@ -1056,6 +1108,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-01T01:57:31+00:00"
+    },
+    "https://github.com/JohnJames29/Barnyard-NX": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/JohnJames29/Barnyard-NX/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "You must provide your own original Windows PC game files of Barnyard (2006). Game assets are not included in this release.\n\n1. Download the latest Barnyard-NX release from the Releases page.\n2. Extract the ZIP file.\n3. Copy the `switch` folder to your Nintendo Switch microSD card.\n4. Copy the `Data` folder from your original PC game installation into `/switch/Barnyard-NX/`.\n5. Merge the folders, preserving the included replacement textures.\n6. Open the Homebrew Menu by holding R while launching a game.\n7. Launch Barnyard-NX.",
+      "editions": "",
+      "overclock_status": "not_required",
+      "overclock_notes": "30 FPS at native 720p handheld and 1080p docked. - No overclocking required! - Smooth gameplay with original graphical quality.\nTested on a Nintendo Switch OLED at stock clocks, with no noticeable graphical issues during hardware testing.",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
     },
     "https://github.com/JohnUzoka/dx-rust-nx": {
       "status": "readme_verified",
@@ -2080,6 +2145,19 @@
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
     },
+    "https://github.com/Thorhax/SecretOfEvermore-NX": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/Thorhax/SecretOfEvermore-NX/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "",
+      "editions": "| | |\n|---|---|\n| File | `Secret of Evermore (U) [!].smc` |\n| Publisher | Square Soft |\n| Developer | Square USA |\n| Year | 1995 |\n| Mapping | HiROM |\n| Region | USA (North America) |\n| Coprocessor | None |\n| CRC32 | `a5c0045e` |\n| SHA-256 | `17c864a76d498feb6479eee8e7d6807b951c66225033228622bb66754baab1db` |",
+      "overclock_status": "mentioned",
+      "overclock_notes": "Hardware-verified desktop & Nintendo Switch port — locked `60.0 fps` on stock un-overclocked `1020 MHz` Nintendo Switch clocks, native `1920×1080` docked / `1280×720` handheld dynamic switching with independent display profiles, full `16:9` widescreen with boss-arena BG1 protection and full-margin sprite extension, 2-Player Co-op (Player 2 controls the Dog), Auto-Sprint, Faster Weapon Charge, Quick-Cast Alchemy shortcuts, Compact Alchemy & Sniff-Spot HUD Widget, HD Rumble, touchscreen Quick Menu UI with large handheld-readable text, Auto-Save Slot on Exit + Slot Management, Audio & DSP controls, HOME/Sleep SRAM safety, and bit-exact AOT vs. Pure LLE verification.",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
     "https://github.com/Thorhax/SegaSonic-NX": {
       "status": "readme_verified",
       "readme_url": "https://github.com/Thorhax/SegaSonic-NX/blob/master/README.md",
@@ -2441,6 +2519,32 @@
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
     },
+    "https://github.com/aks796/abrio_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/aks796/abrio_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "`abrionx` is a native wrapper that runs the 32-bit ARM Android build of\nAngry Birds Rio on Nintendo Switch. It loads the game's own",
+      "requirements": "Docker\nandroid32, the runtime shared by the\n 32-bit ports, at `runtime/` (a git submodule: `git clone --recursive`)\n`ghcr.io/vita2hos/devcontainer/vita2hos` (devkitARM and libnx32) for the\n 32-bit program\n`devkitpro/devkita64` for the launcher\nlibnx32 4.12.0 or newer, the 32-bit\n libnx. The build finds its `prefix/` next to this folder\n (`../libnx32/prefix`), or where `DCRLIBNX32` says\nmesa32, Mesa and libdrmnouveau: its",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
+    "https://github.com/aks796/abseasons_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/aks796/abseasons_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "`abseasonsnx` is a native wrapper that runs the 32-bit ARM Android build of\nAngry Birds Seasons on Nintendo Switch. It loads the game's own",
+      "requirements": "Docker\nandroid32, the runtime shared by the\n 32-bit ports, at `runtime/` (a git submodule: `git clone --recursive`)\n`ghcr.io/vita2hos/devcontainer/vita2hos` (devkitARM and libnx32) for the\n 32-bit program\n`devkitpro/devkita64` for the launcher\nlibnx32 4.12.0 or newer, the 32-bit\n libnx. The build finds its `prefix/` next to this folder\n (`../libnx32/prefix`), or where `DCRLIBNX32` says\nmesa32, Mesa and libdrmnouveau: its",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
     "https://github.com/aks796/abspace_nx": {
       "status": "readme_verified",
       "readme_url": "https://github.com/aks796/abspace_nx/blob/main/README.md",
@@ -2453,6 +2557,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
+    },
+    "https://github.com/aks796/abstarwars_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/aks796/abstarwars_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "`abstarwarsnx` is a native wrapper that runs the 32-bit ARM Android build of\nAngry Birds Star Wars on Nintendo Switch. It loads the game's own",
+      "requirements": "Docker\nandroid32, the runtime shared by the\n 32-bit ports, at `runtime/` (a git submodule: `git clone --recursive`)\n`ghcr.io/vita2hos/devcontainer/vita2hos` (devkitARM and libnx32) for the\n 32-bit program\n`devkitpro/devkita64` for the launcher\nlibnx32 4.12.0 or newer, the 32-bit\n libnx. The build finds its `prefix/` next to this folder\n (`../libnx32/prefix`, `../../libnx32/prefix`), or where `DCRLIBNX32` says\nmesa32, Mesa and libdrmnouveau: its",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
     },
     "https://github.com/aks796/bombsquad_nx": {
       "status": "readme_verified",
@@ -2948,19 +3065,6 @@
       "overclock_source": "",
       "checked_at": "2026-12-07T08:03:06+00:00"
     },
-    "https://github.com/christphe/project-dam-nx": {
-      "status": "readme_verified",
-      "readme_url": "https://github.com/christphe/project-dam-nx/blob/main/README.md",
-      "reason": "",
-      "overview": "Project Dam\nAn opinionated fork of the GoldenEye 007 PC Port\nby James Dansereau and its contributors,",
-      "requirements": "Nintendo Switch: a console running custom firmware with the homebrew\n menu. Launch through title takeover (hold R while starting a game), not from\n the album applet: the game needs the full application memory.\nWindows and Linux (PC): 64-bit x86. Windows releases start with 0.4.0; before that, and for\n Linux, build from source (see below). The renderer is Vulkan, with OpenGL 3.0 as the fallback.\nInput: Switch controllers; on PC, keyboard and mouse or an",
-      "installation": "Switch\n\n1. Copy the `switch/` folder of the release archive to the root of the SD card.\n2. Copy your ROM to `switch/project-dam/data/ge007.ntsc-final.z64`.\n3. Start Project Dam from the homebrew menu. The first launch converts the\n ROM, with a progress bar (a few seconds); later launches skip it. Press A\n when it is done.\n\nSettings, saves and logs live in `switch/project-dam/data/`.\nPC\n\n1. Build the game (Building from source).\n2. Put your ROM in a `data/` folder next to the executable as\n `ge007.ntsc-final.z64`.\n3. Launch it. The first start converts the ROM by itself, as on the Switch.\n4. F10 (controller: Select) opens the options menu.",
-      "editions": "Is this an emulator?\nNo. The game's code is compiled natively for the console or PC, the same way\nthe Perfect Dark PC port works. The N64 hardware is replaced by a small port\nlayer.\nDo I need the game?\nYes. You need a ROM of the US (NTSC-U) version, dumped from a cartridge you own.",
-      "overclock_status": "not_documented",
-      "overclock_notes": "",
-      "overclock_source": "",
-      "checked_at": "2026-12-02T02:19:59+00:00"
-    },
     "https://github.com/clearmoon247/kyujo-trilogy": {
       "status": "readme_verified",
       "readme_url": "https://github.com/clearmoon247/kyujo-trilogy/blob/main/README.md",
@@ -3156,6 +3260,19 @@
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
     },
+    "https://github.com/doggywatty/OpenSyobonNX": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/doggywatty/OpenSyobonNX/blob/master/README.md",
+      "reason": "",
+      "overview": "Open Syobon NX\n==================\nOriginal game developer: Chiku (ちく)\nOpen-source port developer: Mathew Velasquez",
+      "requirements": "",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
     "https://github.com/dpadninja/realdrift_nx": {
       "status": "readme_verified",
       "readme_url": "https://github.com/dpadninja/realdrift_nx/blob/master/README.md",
@@ -3259,6 +3376,19 @@
       "overclock_notes": "NX Options Performance → Clock Profile does not apply Horizon clocks yet. For the game to\nrun well today, use a sys-clk profile (or an\nequivalent clock tool) along these lines:\n\n| Clock | Value |\n|---|---|\n| CPU | 1785 MHz |\n| GPU | 768 MHz |\n| Memory | 1600 MHz |\n\nThose are the clocks I've been using. There is likely headroom to run lower later; but I don't know when I'll be able to do that.",
       "overclock_source": "",
       "checked_at": "2026-12-08T18:18:34+00:00"
+    },
+    "https://github.com/harrysof/VectorNX": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/harrysof/VectorNX/blob/main/README.md",
+      "reason": "",
+      "overview": "VectorNX\n\nPlay Vector (Nekki) on your Nintendo Switch.\n\nVectorNX is a homebrew loader that runs the Android build of Vector on the Switch",
+      "requirements": "A Switch running Atmosphère with hbmenu\nA microSD card (FAT32 or exFAT)\nVector Full 1.5.0 (`com.nekki.vector.paid`, build 5000131), bought on Google Play\nA patched, single `.apk` of your own purchased copy. The stock Play Store APK checks Google Play Services for a license and may not boot, so the check must be removed. Split bundles (`.apks` / `.xapk`) will not work.\n`vectornx.nro` from the Releases page (or build it yourself)",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
     },
     "https://github.com/hazevauks/dantheman_nx": {
       "status": "readme_verified",
@@ -3415,6 +3545,45 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-01T01:57:31+00:00"
+    },
+    "https://github.com/iqbalriz/gangstarwch_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/iqbalriz/gangstarwch_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "`gangstarwchnx` is a native wrapper that runs the 32-bit ARM Android build of Gangstar: West Coast Hustle HD 3.5.0 (`com.gameloft.android.GAND.GloftGANG`) on Ni…",
+      "requirements": "Linux (Ubuntu / Debian / Linux Mint recommended), or Windows with PowerShell\nDocker\nGit\n[!IMPORTANT]\nOn Windows, run `git config --global core.autocrlf false` before cloning. With `autocrlf=true` the runtime's scripts and Makefiles are checked out with CRLF line endings and do not run in the Linux container.",
+      "installation": "1. Download the latest release from the Releases tab:\n`gangstarwchnx0.1.0.zip`\n2. Copy the `switch/gangstarwchnx/` folder from the ZIP to the root of your SD card, so you get:\n3. Place your APK and your game data inside that folder:\n`gangstarwchnx.nro` is already there (from the ZIP).\nCopy your APK into `sdmc:/switch/gangstarwchnx/` (the name of the apk does not matter).\nCopy your phone's `gameloft` folder into `sdmc:/switch/gangstarwchnx/` (it holds `games/gangstar/`).\n4. The final folder structure on your SD card must look like:\n5. Launch Sphaira on your Switch:\nNavigate to Homebrew › Gangstar: West Coast Hustle.\nChoose Install Forwarder.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
+    "https://github.com/iqbalriz/hawx_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/iqbalriz/hawx_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "`hawxnx` is a native wrapper that runs the 32-bit ARM Android build of Tom Clancy's H.A.W.X HD 3.5.0 (`com.gameloft.android.GAND.GloftHAWX.Hawx`) on Nintendo Sw…",
+      "requirements": "Linux (Ubuntu / Debian / Linux Mint recommended), or Windows with PowerShell\nDocker\nGit\n[!IMPORTANT]\nOn Windows, run `git config --global core.autocrlf false` before cloning. With `autocrlf=true` the runtime's scripts and Makefiles are checked out with CRLF line endings and do not run in the Linux container.",
+      "installation": "1. Download the latest release from the Releases tab:\n`hawxnx0.1.0.zip`\n2. Copy the `switch/hawxnx/` folder from the ZIP to the root of your SD card, so you get:\n3. Place your APK and your game data inside that folder:\n`hawxnx.nro` is already there (from the ZIP).\nCopy your APK into `sdmc:/switch/hawxnx/` (the name of the apk does not matter).\nCopy your phone's `gameloft` folder into `sdmc:/switch/hawxnx/` (it holds `games/Hawx/`).\n4. The final folder structure on your SD card must look like:\n5. Launch Sphaira on your Switch:\nNavigate to Homebrew › Tom Clancy's H.A.W.X.\nChoose Install Forwarder.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
+    "https://github.com/iqbalriz/heroofsparta_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/iqbalriz/heroofsparta_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "`heroofspartanx` is a native wrapper that runs the 32-bit ARM Android build of Hero of Sparta HD 1.1.4 (`com.gameloft.android.GAND.GloftSPAW.ML`, the Motorola X…",
+      "requirements": "Linux (Ubuntu / Debian / Linux Mint recommended), or Windows with PowerShell\nDocker\nGit\n[!IMPORTANT]\nOn Windows, run `git config --global core.autocrlf false` before cloning. With `autocrlf=true` the runtime's scripts and Makefiles are checked out with CRLF line endings and do not run in the Linux container.",
+      "installation": "1. Download the latest release from the Releases tab:\n`heroofspartanx0.1.0.zip`\n2. Copy the `switch/heroofspartanx/` folder from the ZIP to the root of your SD card, so you get:\n3. Place your APK and your game data inside that folder:\n`heroofspartanx.nro` is already there (from the ZIP).\nCopy your APK into `sdmc:/switch/heroofspartanx/` (the name of the apk does not matter).\nCopy your phone's `gameloft` folder into `sdmc:/switch/heroofspartanx/` (it holds `games/hos/`).\n4. The final folder structure on your SD card must look like:\n5. Launch Sphaira on your Switch:\nNavigate to Homebrew › Hero of Sparta.\nChoose Install Forwarder.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
     },
     "https://github.com/iqbalriz/mcsandstorm_nx": {
       "status": "readme_verified",
@@ -3663,6 +3832,19 @@
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
     },
+    "https://github.com/mzy1996/bia2_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/mzy1996/bia2_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "English | 简体中文",
+      "requirements": "The 1.0.4 APK, whose `lib/armeabi-v7a/libbia2.so` is 6999263 bytes.\nIts cache `gameloft/games/bia2/` (`obj`, `sprites`, `gametextures`,\n `sounds/`, `TEXT`, ...). The UKR-RUS cache works: the game's text files are\n `TEXTEN/DE/FR/IT/SP/JP/CH`; there is no `TEXTRU`, and Chinese is `TEXTCH`.\nA Switch with Atmosphère (32-bit homebrew support) and a launcher that can\n install a forwarder for an NRO (sphaira or equivalent).",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
     "https://github.com/mzy1996/mc2bp_nx": {
       "status": "readme_verified",
       "readme_url": "https://github.com/mzy1996/mc2bp_nx/blob/main/README.md",
@@ -3675,6 +3857,32 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-01T01:57:31+00:00"
+    },
+    "https://github.com/mzy1996/nova_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/mzy1996/nova_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "The game's APK — an `armeabi` build carrying `lib/armeabi/libnova.so`\n (7 138 247 bytes for 4.0.5), plus the matching extracted data.\nA Switch with Atmosphère (32-bit homebrew support) and a launcher that can\n install a forwarder for an NRO (sphaira, or any equivalent).\n\nNothing of the game is in this repository: no APK, no data, no textures. The\nAPK and its data are yours to supply.",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
+    "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/mzy1996/rainbowsix_shadow_vanguard_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "1. Download `rainbowsixshadowvanguardnxsdv1.0.0.zip` from\n Releases and unpack it into the root of your SD card, so\n that `sdmc:/switch/rainbowsixshadowvanguardnx/` holds the NRO (and\n `LOGO.mjpeg`, if the zip has one).\n2. Copy your own game files in, next to the NRO:\nthe game APK: the Xperia Play build or the \"HD Free\" one, either works because both carry the same engine (any file name — it only has to contain\n `lib/armeabi-v7a/librainbowsix.so`, 6466208 bytes);\nthe game data, keeping the phone's own folder name:\n `gameloft/games/GloftR6HP/` (about 754 MB).\n3. Start `rainbowsixshadowvanguardnx.nro` from the Homebrew Menu. On the",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
     },
     "https://github.com/neverlless/tsto-nx": {
       "status": "readme_verified",
@@ -4079,6 +4287,19 @@
       "overclock_source": "",
       "checked_at": "2026-12-07T08:03:06+00:00"
     },
+    "https://github.com/simplePsyduck/cwkingdom_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/simplePsyduck/cwkingdom_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
+    },
     "https://github.com/souldbminerr/0ad-switch": {
       "status": "readme_verified",
       "readme_url": "https://github.com/souldbminerr/0ad-switch/blob/main/README.md",
@@ -4273,6 +4494,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
+    },
+    "https://github.com/xflipperkast/MKDS_RE_NX": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/xflipperkast/MKDS_RE_NX/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "1. Get `MKDSRENX.nro` or build it from source.\n2. Rename your European Mario Kart DS ROM dump (`AMCP`) to `mkds.nds`.\n3. Place both files on your Switch SD card as shown below. Hold R while launching a game to open full-memory hbmenu, then start MKDSRENX.\n\nThe port stores its save, WFC identity, and settings beside the ROM. Existing installations in `/switch/mkds-native/` still work with `mkds.nds` in that folder.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T02:57:57+00:00"
     },
     "https://github.com/xflipperkast/PVZ2RF_NX": {
       "status": "readme_verified",
