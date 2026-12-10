@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T02:57:57+00:00",
-    "port_count": 361,
-    "repositories": 359,
+    "generated_at": "2026-12-10T22:36:12+00:00",
+    "port_count": 363,
+    "repositories": 361,
     "statuses": {
-      "readme_verified": 359
+      "readme_verified": 361
     },
     "note": "Overclock details come from the authors; mentions are not evidence it is necessary.",
     "overclock_statuses": {
@@ -12,7 +12,7 @@
       "recommended": 3,
       "optional": 2,
       "not_required": 7,
-      "mentioned": 37,
+      "mentioned": 39,
       "not_documented": 310
     }
   },
@@ -1003,7 +1003,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-26T08:12:40+00:00"
+      "checked_at": "2026-12-10T22:36:12+00:00"
     },
     "https://github.com/GlitchedDeveloper/ff4_nx": {
       "status": "readme_verified",
@@ -1837,6 +1837,19 @@
       "overclock_source": "",
       "checked_at": "2026-11-28T07:44:14+00:00"
     },
+    "https://github.com/Parm-1/ghostship-deko3d": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/Parm-1/ghostship-deko3d/blob/master/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "1. Download the Switch ZIP from Releases and extract it to the root of your SD card. The release installs into its own `switch/ghostship-deko3d/` directory.\n2. Run Ghostship 3.0.0 on a desktop with your own supported US or Japanese Super Mario 64 dump to generate `sm64.o2r`. Copy `sm64.o2r` alongside `switch/ghostship-deko3d/Ghostship.nro`. If the Switch reports an outdated archive, regenerate it with the desktop version above.\n3. Open `Ghostship.nro` from full-memory Homebrew Menu. If you use title takeover, hold R while launching an installed game to open Homebrew Menu.\n4",
+      "editions": "",
+      "overclock_status": "mentioned",
+      "overclock_notes": "| Settings → Graphics → CRT Filter | On, with faint scanlines and slight screen curvature | | Stock Performance, internal resolution, and VSync | Stock clocks, 1×, and VSync on | | Interpolation | 60 FPS target with the original 30 Hz game simulation |",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T22:36:12+00:00"
+    },
     "https://github.com/Petit-Prince-dev/PokeMMO-NX": {
       "status": "readme_verified",
       "readme_url": "https://github.com/Petit-Prince-dev/PokeMMO-NX/blob/main/README.md",
@@ -2234,7 +2247,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-26T08:12:40+00:00"
+      "checked_at": "2026-12-10T22:36:12+00:00"
     },
     "https://github.com/Thorhax/VF2-NX-Modern": {
       "status": "readme_verified",
@@ -2798,12 +2811,12 @@
       "reason": "",
       "overview": "",
       "requirements": "",
-      "installation": "",
+      "installation": "Read INSTALL.md (en español: INSTALAR.md). In\nshort: download one program, click through its six pages, copy the result to the SD\ncard, and run the installer on the Switch. Or watch it (captions, no voice):\n\n| Windows (9 min) | Linux (7 min) |\n| --- | --- |\n| [](https://github.com/antoniotorres02/isaac-switch-native/releases/download/tutorial/tutorial-windows-en.mp4) | [](https://github.com/antoniotorres02/isaac-switch-native/releases/download/tutorial/tutorial-linux-en.mp4) |\n| English · Español | English · Español |\n\nAll four videos are also on the tutorial page.\n\nWhere things go on the SD card once it is installed:\n\n| What | Where |",
       "editions": "",
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-26T08:12:40+00:00"
+      "checked_at": "2026-12-10T22:36:12+00:00"
     },
     "https://github.com/artslay/NearChuckle_nx": {
       "status": "readme_verified",
@@ -3128,7 +3141,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-26T08:12:40+00:00"
+      "checked_at": "2026-12-10T22:36:12+00:00"
     },
     "https://github.com/deathkiller/jazz2": {
       "status": "readme_verified",
@@ -3376,6 +3389,19 @@
       "overclock_notes": "NX Options Performance → Clock Profile does not apply Horizon clocks yet. For the game to\nrun well today, use a sys-clk profile (or an\nequivalent clock tool) along these lines:\n\n| Clock | Value |\n|---|---|\n| CPU | 1785 MHz |\n| GPU | 768 MHz |\n| Memory | 1600 MHz |\n\nThose are the clocks I've been using. There is likely headroom to run lower later; but I don't know when I'll be able to do that.",
       "overclock_source": "",
       "checked_at": "2026-12-08T18:18:34+00:00"
+    },
+    "https://github.com/guiwege/jetforcegemini-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/guiwege/jetforcegemini-nx/blob/master/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "A Switch running custom firmware (Atmosphère) with the Homebrew Menu.\nYour own Jet Force Gemini (USA) dump. It is the only version accepted.\n\n| Check | Value |\n|---|---|\n| Region / serial | USA, `NJFE` |\n| Game id | `jfg-us` |\n| Internal name | `JET FORCE GEMINI ` (20 characters, trailing spaces) |\n| Cart dump size | ~32 MiB |\n| SHA-1 (`.z64`, big-endian) | `493ced9008dbe932d6e91179b68e8630cf23a023` |\n| XXH3 (what the NRO checks) | `0x44830C263C2DE108` |",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "mentioned",
+      "overclock_notes": "build. That is with Clock Profile 1 (Docked GPU, the default) or sys-clk if APM does not stick; see Performance.\nClocks did not rise: Clock Profile 1 may be a no-op on that firmware; 2 / 3 never apply clocks. Use sys-clk 1785 / 768 / 1600 (Performance).\n| 1 | Docked GPU in Handheld (default) | APM Docked GPU in handheld (`0x00010001`, 768 MHz). Docked already runs at docked clocks. | | 2 | Horizon OC Docked Clocks | No-op. Use sys-clk. | | 3 | CPU Boost (Horizon OC) | No-op. Use sys-clk. |\n| 2 | Horizon OC Docked Clocks | No-op. Use sys-clk. | | 3 | CPU Boost (Horizon OC) | No-op. Use sys-clk. |\nin-process APM path is a no-op on that firmware",
+      "overclock_source": "",
+      "checked_at": "2026-12-10T22:36:12+00:00"
     },
     "https://github.com/harrysof/VectorNX": {
       "status": "readme_verified",

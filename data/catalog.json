@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T02:57:56+00:00",
+    "generated_at": "2026-12-10T22:36:10+00:00",
     "sources": {
-      "SwitchPorts": "391 importados",
-      "HB App Store": "520 importados",
+      "SwitchPorts": "393 importados",
+      "HB App Store": "519 importados",
       "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 66"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
-    "covers_checked_at": "2026-12-09T11:15:13+00:00",
-    "covers_resolved": 26,
+    "covers_checked_at": "2026-12-10T22:36:11+00:00",
+    "covers_resolved": 25,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 977,
+    "unique_records": 978,
     "cover_breakdown": {
-      "real_artwork": 26,
-      "homebrew_icons": 518,
-      "nx_flow_illustrations": 433,
-      "visually_covered": 977
+      "real_artwork": 25,
+      "homebrew_icons": 517,
+      "nx_flow_illustrations": 436,
+      "visually_covered": 978
     }
   },
   "items": [
@@ -3155,7 +3155,7 @@
       "title": "🟢 Mario Kart DS",
       "type": "Port",
       "platform": "Nintendo DS",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/xflipperkast/MKDS_RE_NX",
@@ -3298,6 +3298,18 @@
       "description": "Revisa la fuente original y sus requisitos.",
       "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/F-Zero%20X%20%28USA%29.png",
       "cover_source": "Libretro thumbnails"
+    },
+    {
+      "id": "switchports-38e6f5b004f510",
+      "title": "🟢 Jet Force Gemini",
+      "type": "Port",
+      "platform": "Nintendo 64",
+      "version": "1.0.0-alpha.1",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/guiwege/jetforcegemini-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
     },
     {
       "id": "switchports-456e86780cbc6c",
@@ -3486,8 +3498,20 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
-      "id": "switchports-ad99251713ca54",
-      "title": "Super Mario 64",
+      "id": "switchports-044c1de6d8df12",
+      "title": "🟢 Super Mario 64 (Ghostship-deko3d)",
+      "type": "Port",
+      "platform": "Nintendo 64",
+      "version": "3.0.0-r1",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/Parm-1/ghostship-deko3d",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-114fb6c6463e73",
+      "title": "Super Mario 64 (HarbourMasters)",
       "type": "Port",
       "platform": "Nintendo 64",
       "version": "3.0.0",
@@ -3496,9 +3520,7 @@
       "url": "https://github.com/HarbourMasters/Ghostship",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/super-mario-64-gets-a-new-pc-port-from-the-harbour-masters-team.678985/",
-      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Super%20Mario%2064%20(USA).png",
-      "cover_source": "Personalizado"
+      "discussion": "https://gbatemp.net/threads/super-mario-64-gets-a-new-pc-port-from-the-harbour-masters-team.678985/"
     },
     {
       "id": "switchports-8dbda9809e992f",
@@ -3819,7 +3841,7 @@
       "title": "🟢 Beat Banger",
       "type": "Port",
       "platform": "PC",
-      "version": "7.4.0",
+      "version": "7.7.0",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/Bizzerowasnotavailable/beatbanger-nx",
@@ -7469,20 +7491,6 @@
       "download": "https://switch.cdn.fortheusers.org/zips/Neumann.zip",
       "icon": "https://switch.cdn.fortheusers.org/packages/Neumann/icon.png",
       "description": "Nintendo Switch SaveDate Backup & Restore Tool\\n\\nSpecial Thanks\\n\\nEdiZon\\nswitch-portlibs-examples",
-      "status": "Publicado en HB App Store"
-    },
-    {
-      "id": "hbas-nexstatus",
-      "title": "NexStatus",
-      "type": "Utilidad",
-      "platform": "Nintendo Switch",
-      "source": "HB App Store",
-      "version": "1.3.2",
-      "author": "ILALEX",
-      "url": "https://hb-app.store/switch/NexStatus",
-      "download": "https://switch.cdn.fortheusers.org/zips/NexStatus.zip",
-      "icon": "https://switch.cdn.fortheusers.org/packages/NexStatus/icon.png",
-      "description": "NexStatus shows who is online on Nextendo. The home screen lists games with a live player count, and opening a game shows its rooms and the players in them. After you sign in with a QR code, friends are marked in the list. Counts refresh about every 15 seconds while the app is open.\\n\\nAn Ultrahand overlay shows the same public totals without signing in. Updates can be installed from inside the app.\\n\\nAI use: Co-written with AI. AI also used for: icon/banner art.",
       "status": "Publicado en HB App Store"
     },
     {
