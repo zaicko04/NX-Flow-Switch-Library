@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T14:59:53+00:00",
+    "generated_at": "2026-12-12T09:30:44+00:00",
     "sources": {
       "SwitchPorts": "393 importados",
       "HB App Store": "519 importados",
-      "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 66"
+      "GBAtemp": "80 importados"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
-    "covers_checked_at": "2026-12-10T22:36:11+00:00",
+    "covers_checked_at": "2026-12-12T09:30:44+00:00",
     "covers_resolved": 25,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 978,
+    "unique_records": 986,
     "cover_breakdown": {
       "real_artwork": 25,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 436,
-      "visually_covered": 978
+      "nx_flow_illustrations": 444,
+      "visually_covered": 986
     }
   },
   "items": [
@@ -12277,12 +12277,12 @@
       "status": "Publicado en HB App Store"
     },
     {
-      "id": "gbatemp-b96ebcd894c0f9",
-      "title": "[WIP] Metal Gear Solid V: The Phantom Pain – native Switch port (in development)",
+      "id": "gbatemp-ead10a2cbab072",
+      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/wip-metal-gear-solid-v-the-phantom-pain-native-switch-port-in-development.686306/",
+      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12293,6 +12293,136 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-fe638e381b7112",
+      "title": "[Release] X-Men Origins: Wolverine for Nintendo Switch | XMOW-nx",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-x-men-origins-wolverine-for-nintendo-switch-xmow-nx.686816/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-be9e15cef8dfec",
+      "title": "PPSSPP-nx -",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/ppsspp-nx.684504/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-384f3db70d5327",
+      "title": "Fallout: New Vegas (360 Ver.) - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/fallout-new-vegas-360-ver-switch-port.687243/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-d2edfb893c2dcc",
+      "title": "2Ship2Harkinian Switch Port - Gyro and Rumble Support",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-b63dab54086848",
+      "title": "[Release] h2nx: Halo 2 (original Xbox) running natively on Switch, build it from your own disc",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-h2nx-halo-2-original-xbox-running-natively-on-switch-build-it-from-your-own-disc.687493/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-91eb5bae3a0eca",
+      "title": "Mario kart world switch 1 Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/mario-kart-world-switch-1-port.687482/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0cea4a992286d4",
+      "title": "Atmosphere-NX - Custom Firmware in development by SciresM",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/atmosphere-nx-custom-firmware-in-development-by-sciresm.496832/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-53875e35b2ff16",
+      "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps (WIP)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-3ds-nx-your-own-3ds-game-backups-as-native-switch-homebrew-apps-wip.687445/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-54ca399ec27a3b",
+      "title": "[Release] Nexus USB HATS — Install and play Switch games from HDDs, SSDs and USB flash drives",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-nexus-usb-hats-install-and-play-switch-games-from-hdds-ssds-and-usb-flash-drives.685800/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-312ad59b55769d",
+      "title": "[Release] BetterBedrock NX - Vibrant Visuals on Switch 1, Microsoft sign-in fix and your own server for Minecraft Bedrock",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-betterbedrock-nx-vibrant-visuals-on-switch-1-microsoft-sign-in-fix-and-your-own-server-for-minecraft-bedrock.685052/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0591d178538a3d",
+      "title": "Switch Ports Daily — every unofficial Switch game port, verified, updated twice a day",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-4a35d9d43fe106",
+      "title": "[Release] Hollow Knight: Silksong (v1.0.30000) - Visual & Camera Tweaks Mod (No Blur, No Vignette, No HeroLight, Jitter-Free Zoom)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-hollow-knight-silksong-v1-0-30000-visual-camera-tweaks-mod-no-blur-no-vignette-no-herolight-jitter-free-zoom.684584/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-b96ebcd894c0f9",
+      "title": "[WIP] Metal Gear Solid V: The Phantom Pain – native Switch port (in development)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/wip-metal-gear-solid-v-the-phantom-pain-native-switch-port-in-development.686306/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12397,16 +12527,6 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-54ca399ec27a3b",
-      "title": "[Release] Nexus USB HATS — Install and play Switch games from HDDs, SSDs and USB flash drives",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-nexus-usb-hats-install-and-play-switch-games-from-hdds-ssds-and-usb-flash-drives.685800/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-5c803b0decb589",
       "title": "[Release] Dragon Ball Z: Budokai 3 HD for Nintendo Switch | Budokai3-nx",
       "type": "Comunidad",
@@ -12503,16 +12623,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/wip-metal-gear-solid-the-twin-snakes-for-nintendo-switch-mgstts-nx.686817/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-312ad59b55769d",
-      "title": "[Release] BetterBedrock NX - Vibrant Visuals on Switch 1, Microsoft sign-in fix and your own server for Minecraft Bedrock",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-betterbedrock-nx-vibrant-visuals-on-switch-1-microsoft-sign-in-fix-and-your-own-server-for-minecraft-bedrock.685052/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12627,32 +12737,12 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-0cea4a992286d4",
-      "title": "Atmosphere-NX - Custom Firmware in development by SciresM",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/atmosphere-nx-custom-firmware-in-development-by-sciresm.496832/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-c283170a0b077d",
       "title": "[Release] NXPress - NSZ/XCZ compressor for NSP, XCI and SuperNSP, nsz-compatible (Windows / macOS / Linux)",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/release-nxpress-nsz-xcz-compressor-for-nsp-xci-and-supernsp-nsz-compatible-windows-macos-linux.685719/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-be9e15cef8dfec",
-      "title": "PPSSPP-nx -",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/ppsspp-nx.684504/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12853,16 +12943,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/tekken-3-definitive-edition-native-port.686192/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-d2edfb893c2dcc",
-      "title": "2Ship2Harkinian Switch Port - Gyro and Rumble Support",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
