@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T21:28:47+00:00",
-    "port_count": 363,
-    "repositories": 361,
+    "generated_at": "2026-12-14T13:58:59+00:00",
+    "port_count": 372,
+    "repositories": 370,
     "statuses": {
-      "readme_verified": 361
+      "readme_verified": 370
     },
     "note": "Overclock details come from the authors; mentions are not evidence it is necessary.",
     "overclock_statuses": {
@@ -12,8 +12,8 @@
       "recommended": 3,
       "optional": 2,
       "not_required": 7,
-      "mentioned": 39,
-      "not_documented": 310
+      "mentioned": 43,
+      "not_documented": 315
     }
   },
   "by_repo": {
@@ -199,6 +199,32 @@
       "overclock_source": "",
       "checked_at": "2026-12-10T02:57:57+00:00"
     },
+    "https://github.com/BanhMi93P/miside-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/BanhMi93P/miside-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "devkitPro / devkitA64 (`C:\\devkitPro`) with `libnx`, `mesa-switch-sdk` (`switch-mesa`), `switch-zlib`, `switch-sdl2`, and `elf2nro`.\nWindows PowerShell 5.1+.\nPlace a custom `icon.png` (`256×256` recommended) in the repository root before building.",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "mentioned",
+      "overclock_notes": "- `boot.config`: On first launch, the wrapper automatically checks `assets/bin/Data/boot.config` and sets `memorysetup-main-allocator-mimalloc-enabled=0` for Switch memory compatibility. Make sure the SD card is writable. > - Automatic Safe Clocks: Once past initial boot loading, the loader applies CPU `1224 MHz` / Handheld GPU `460.8 MHz` / Stock RAM (`EMC` untouched) via `clkrst` (keeping Docked `768 MHz` GPU untouched), and restores stock clocks on exit or sleep.",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
+    },
+    "https://github.com/BanhMi93P/wod-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/BanhMi93P/wod-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "A hacked Nintendo Switch running Atmosphère (or compatible CFW).\nFull RAM Mode (Title Override): Hold `R` while launching any installed game/title to open the Homebrew Menu with full memory access. Do NOT launch in Applet Mode (Album) — the game requires full memory and will fail to load in Applet Mode.\nYour own World of Demons `v1.0.2` Android APK (`arm64-v8a`).",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "mentioned",
+      "overclock_notes": "Playable 3D Combat at Stock Clock: Achieves `35–55 FPS` at `1280×720` stock clock; defaults to `1152×648` (`ocmode=stock`, `fps=60`) for extra GPU headroom. - Vulkan Rendering via Mesa NVK: Translates Unity's Vulkan backend onto Nintendo Switch hardware via Mesa 26.2.4 NVK with persistent shader disk caching.",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
+    },
     "https://github.com/BirdSentinel/rvgl-for-switch": {
       "status": "readme_verified",
       "readme_url": "https://github.com/BirdSentinel/rvgl-for-switch/blob/master/README.md",
@@ -224,6 +250,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-10T02:57:57+00:00"
+    },
+    "https://github.com/Bizzerowasnotavailable/fnia-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/Bizzerowasnotavailable/fnia-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
     },
     "https://github.com/ChanseyIsTheBest/MBHaxe-Switch": {
       "status": "readme_verified",
@@ -912,7 +951,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "CBFD-NX is an unofficial Conker's Bad Fur Day recompilation for Nintendo Switch. Features 60FPS at 720p portable/1080p docked at stock clocks, widescreen support, graphical enhancements (some of these are heavy and might break the game, use at your own discretion), texture pack, RetroAchievements, rumble. Requires your own ROM.",
       "overclock_source": "",
-      "checked_at": "2026-11-30T08:15:02+00:00"
+      "checked_at": "2026-12-14T13:58:59+00:00"
     },
     "https://github.com/DomazinUS/RaceWave46-Switch": {
       "status": "readme_verified",
@@ -1186,6 +1225,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-09T11:15:15+00:00"
+    },
+    "https://github.com/Kaays/warband_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/Kaays/warband_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "warbandnx: Mount &amp; Blade: Warband for Nintendo Switch\n\n An unofficial native homebrew port of the 32-bit Android release of Warband, which plays at stock cl…",
+      "requirements": "A Switch running Atmosphère custom firmware: a version that supports your firmware (tested: Atmosphère 1.12.2\n on firmware 23.0.1). The port itself has no firmware-specific requirement. Keep sphaira up to date too.\nsphaira, to install the HOME-menu forwarder. The game only runs\n from its own HOME-menu icon (a forwarder), not from the homebrew menu or the album.",
+      "installation": "1. Download `warbandnx.nro` from the Releases page.\n2. Put the files on the SD card like this:\n\n3. Install the forwarder: in sphaira, go to Homebrew → Mount & Blade: Warband → Install Forwarder.\n Started from the homebrew menu (album or title override), the NRO only shows these instructions: the\n 32-bit game program has to be installed into its own HOME-menu icon.\n4. Start the new Mount & Blade: Warband icon on the HOME menu.\n5. The first start takes a while. It unpacks the game's libraries from the APK and extracts both OBBs\n (they are FAT disk images) into `obb/main/` and `obb/patch/`, with a progress bar. Later starts skip this.",
+      "editions": "",
+      "overclock_status": "mentioned",
+      "overclock_notes": "An unofficial native homebrew port of the 32-bit Android release of Warband, which plays at stock clocks. \nVersion: 1.0.0. The full campaign is playable at the console's stock clocks. - Languages: English, English (UK), German, French, Spanish, Polish, Czech, Hungarian, Turkish.\n| Touch screen | On / Off | | | CPU / GPU / RAM clock | Stock or higher | Stock is what the port is made for. Higher clocks are there for those who want them. | | CPU boost when loading | On / Off | 1785 MHz only during long frames (loading, saving). |\nSaving takes about a second, because the game builds the whole save file in one go",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
     },
     "https://github.com/KawaiiBunga/BattleShipNX": {
       "status": "readme_verified",
@@ -3351,6 +3403,19 @@
       "overclock_source": "",
       "checked_at": "2026-12-02T02:19:59+00:00"
     },
+    "https://github.com/fildicio/kh358-nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/fildicio/kh358-nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "1. Extract the game's data with upstream's tools on your PC:\n `python3 tools/extractdata.py /path/to/game.nds`\n2. Copy `khdays.nro`, `data/` and optional `mods/` to `sdmc:/switch/khdays/`.\n3. Hold R while starting any game (title takeover) and pick `khdays` in hbmenu.\n Not from the Album: it gets too little memory there.\n\nSettings are in `sdmc:/switch/khdays/settings.ini`, written with defaults on the first run.\nReport problems in the issues with\n`sdmc:/switch/khdays/present.log`.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
+    },
     "https://github.com/gabryboy12-ai/StarCraft64-NX": {
       "status": "readme_verified",
       "readme_url": "https://github.com/gabryboy12-ai/StarCraft64-NX/blob/main/README.md",
@@ -3441,6 +3506,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-12T09:30:46+00:00"
+    },
+    "https://github.com/hazevauks/quadropusrampage_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/hazevauks/quadropusrampage_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "A Switch with Atmosphère and sphaira\nYour own APK of Quadropus Rampage 100.0.28 (`com.bscotch.quadropus`,\n versionCode 100000028, one file of about 84 MB with the `armeabi-v7a`\n libraries inside). Builds with Google Play's protection, such as the split\n install of 100.0.41, do not run: an APK with\n `lib/armeabi-v7a/libpairipcore.so` is refused.",
+      "installation": "1. Copy `quadropusrampagenx.nro` to `sd:/switch/quadropusrampagenx/`.\n2. Copy your APK into the same folder (any file name ending in `.apk`).\n3. In sphaira: Homebrew › Quadropus Rampage › Install Forwarder.\n4. Start the new icon on the HOME menu. The first start unpacks the game's\n libraries from the APK, once.\n\nTo update, replace the NRO in the folder and start the icon: the port\nupdates itself.\n\nTo remove it, delete `sd:/switch/quadropusrampagenx/` and the folder under\n`atmosphere/contents/` named in `titleid.txt`.\n\nSaves are in `sd:/switch/quadropusrampagenx/save/`.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
     },
     "https://github.com/hazevauks/smashhit_nx": {
       "status": "readme_verified",
@@ -4144,6 +4222,19 @@
       "overclock_source": "",
       "checked_at": "2026-12-08T01:57:01+00:00"
     },
+    "https://github.com/saekaze/th14-switch": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/saekaze/th14-switch/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "⚠️ Disclaimer: In compliance with ZUN's guidelines and copyright law, this repository contains ONLY the homebrew engine code. No game assets are distributed. You must legally own a copy of Touhou 14: Double Dealing Character v1.00b.",
+      "editions": "",
+      "overclock_status": "mentioned",
+      "overclock_notes": "🔨 The whole game from the eagler-touhou TH14 runtime: Reimu, Marisa and Sakuya with both of their shot types, Game Start, Extra Start, Practice, Spell Practice and replays. 🧊 Full speed on stock clocks. Stage 1 on Lunatic holds 60 fps: the drawing programs the game uses most are built behind the loading screen, and the game runs exactly one tick per screen refresh, so a slow frame never snowballs into catch-up ticks. 🔊 Clean sound. Music and sound effects play without crackle: three audio buffers stay queued and the music is read ahead from `thbgm.dat` on another CPU core.",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
+    },
     "https://github.com/saekaze/th15-switch": {
       "status": "readme_verified",
       "readme_url": "https://github.com/saekaze/th15-switch/blob/main/README.md",
@@ -4325,6 +4416,32 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-10T02:57:57+00:00"
+    },
+    "https://github.com/sodasoba1/Cho-Ren-Cha-NX": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/sodasoba1/Cho-Ren-Cha-NX/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
+    },
+    "https://github.com/sodasoba1/salamander_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/sodasoba1/salamander_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "1. Download `salamandernx.zip` from the Releases page (or from a workflow run's artifacts).\n2. Unzip it at the root of the SD card. You get:\n\n3. Copy your own Salamander APK (`com.flamingo.salamander`, `armeabi`) into `sd:/switch/salamandernx/`. Any file ending in `.apk` works. The APK is not included.\n4. Start it from sphaira (with hbl32 support) or, if you built the ExeFS version, from the launcher NRO, which installs it onto a sphaira forwarder icon.\n5. The first start unpacks the game's library from the APK. If that step fails, delete the unpacked library and `.setup` in the game folder to redo it.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-14T13:58:59+00:00"
     },
     "https://github.com/souldbminerr/0ad-switch": {
       "status": "readme_verified",
@@ -4662,7 +4779,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-30T08:15:02+00:00"
+      "checked_at": "2026-12-14T13:58:59+00:00"
     },
     "https://github.com/xflipperkast/papascluckeria_nx": {
       "status": "readme_verified",
@@ -4675,7 +4792,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-30T08:15:02+00:00"
+      "checked_at": "2026-12-14T13:58:59+00:00"
     },
     "https://github.com/xflipperkast/papaspaleteria_nx": {
       "status": "readme_verified",
@@ -4688,7 +4805,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-11-30T08:15:02+00:00"
+      "checked_at": "2026-12-14T13:58:59+00:00"
     },
     "https://github.com/xflipperkast/pou_nx": {
       "status": "readme_verified",

@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T21:28:45+00:00",
+    "generated_at": "2026-12-14T13:58:59+00:00",
     "sources": {
-      "SwitchPorts": "393 importados",
+      "SwitchPorts": "403 importados",
       "HB App Store": "519 importados",
-      "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 74"
+      "GBAtemp": "86 importados"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
     "covers_checked_at": "2026-12-13T21:28:45+00:00",
     "covers_resolved": 25,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 986,
+    "unique_records": 1004,
     "cover_breakdown": {
       "real_artwork": 25,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 444,
-      "visually_covered": 986
+      "nx_flow_illustrations": 462,
+      "visually_covered": 1004
     }
   },
   "items": [
@@ -334,7 +334,7 @@
       "title": "🟢 PPSSPP-NX",
       "type": "Emulador",
       "platform": "PSP",
-      "version": "1.1.3",
+      "version": "1.2.0",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/ppsspp-nx",
@@ -393,6 +393,19 @@
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
       "discussion": "https://gbatemp.net/threads/vita3k-playstation-vita.684076/"
+    },
+    {
+      "id": "switchports-e1772c240db44a",
+      "title": "RealLive Visual Novel Engine",
+      "type": "Emulador",
+      "platform": "VN",
+      "version": "1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/XasterVN/RLVM-NX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/release-rlvm-nx-reallive-visual-novel-engine-port.687540/"
     },
     {
       "id": "switchports-170974f7921b40",
@@ -881,6 +894,18 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-2f5904fa40fbd0",
+      "title": "Mount & Blade: Warband",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/Kaays/warband_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-e9f0ed70e7553d",
       "title": "Need for Speed: Most Wanted (2012)",
       "type": "Port",
@@ -950,6 +975,18 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-1df3c06015cf9c",
+      "title": "Quadropus Rampage",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "0.1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/hazevauks/quadropusrampage_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-eb2a4909042e8a",
       "title": "🟢 Rainbow Six: Shadow Vanguard",
       "type": "Port",
@@ -984,6 +1021,19 @@
       "url": "https://github.com/iqbalriz/fiestarun_nx",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-a606ea179c64e5",
+      "title": "Salamander HD",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "0.0.2",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/sodasoba1/salamander_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/salamander_nx-salamander-hd-remaster-android-running-natively-on-switch.687553/"
     },
     {
       "id": "switchports-dc7c4954d5357a",
@@ -2214,6 +2264,18 @@
       "discussion": "https://gbatemp.net/threads/metroid-prime-origins-fan-game-nintendo-switch-port.684635/"
     },
     {
+      "id": "switchports-50b6a10db25c43",
+      "title": "MiSide",
+      "type": "Port",
+      "platform": "Android 64bit",
+      "version": "1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/BanhMi93P/miside-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-db6108b2c4421b",
       "title": "MUL.MASH.TAB.BA.GAL.GAL",
       "type": "Port",
@@ -2933,6 +2995,18 @@
       "discussion": "https://gbatemp.net/threads/wheres-my-water-1-2-switch-port.683427/"
     },
     {
+      "id": "switchports-b68eb10b25f09e",
+      "title": "World of Demons",
+      "type": "Port",
+      "platform": "Android 64bit",
+      "version": "1.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/BanhMi93P/wod-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-a1f3f57c574f7d",
       "title": "Ys Chronicles 1",
       "type": "Port",
@@ -2956,6 +3030,19 @@
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
       "discussion": "https://gbatemp.net/threads/zookeeper-dx-switch-port.682974/"
+    },
+    {
+      "id": "switchports-e55a07124be16f",
+      "title": "Cho Ren Sha",
+      "type": "Port",
+      "platform": "Arcade",
+      "version": "0.02",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/sodasoba1/Cho-Ren-Cha-NX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/cho-ren-sha-68k-nx.687462/"
     },
     {
       "id": "switchports-eba27d293d75d9",
@@ -3151,11 +3238,23 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-cbaf3fdd80d5ae",
+      "title": "Kingdom Hearts 358/2 Days",
+      "type": "Port",
+      "platform": "Nintendo DS",
+      "version": "0.2.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/fildicio/kh358-nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-473e2c8a9380c2",
       "title": "🟢 Mario Kart DS",
       "type": "Port",
       "platform": "Nintendo DS",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/xflipperkast/MKDS_RE_NX",
@@ -3829,7 +3928,7 @@
       "title": "🟢 Barnyard",
       "type": "Port",
       "platform": "PC",
-      "version": "0.90.0",
+      "version": "0.92.0",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/JohnJames29/Barnyard-NX",
@@ -3879,7 +3978,7 @@
       "title": "🟢 Buckshot Roulette",
       "type": "Port",
       "platform": "PC",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/HolyJoey/buckshot-roulette-nx",
@@ -4143,6 +4242,18 @@
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/NaGaa95/freespace2_nx",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-d480912b80841f",
+      "title": "🟢 Five Nights in Anime",
+      "type": "Port",
+      "platform": "PC",
+      "version": "released",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/Bizzerowasnotavailable/fnia-nx",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos."
     },
@@ -4852,6 +4963,19 @@
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/saekaze/th12-switch/",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/touhou-project-on-switch-all-ports-in-one-place.684850/"
+    },
+    {
+      "id": "switchports-79a0f942dea0c6",
+      "title": "Touhou 14: Double Dealing Character",
+      "type": "Port",
+      "platform": "PC",
+      "version": "1.00b-r1",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/saekaze/th14-switch",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
       "discussion": "https://gbatemp.net/threads/touhou-project-on-switch-all-ports-in-one-place.684850/"
@@ -5707,7 +5831,7 @@
       "type": "Juego homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "1.1",
+      "version": "1.2",
       "author": "Mayo0x0",
       "url": "https://hb-app.store/switch/Clanbomber",
       "download": "https://switch.cdn.fortheusers.org/zips/Clanbomber.zip",
@@ -6533,7 +6657,7 @@
       "type": "Homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "6.5.5",
+      "version": "6.5.6",
       "author": "CTCaer",
       "url": "https://hb-app.store/switch/Hekate",
       "download": "https://switch.cdn.fortheusers.org/zips/Hekate.zip",
@@ -7429,7 +7553,7 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "1.0",
+      "version": "1.0.1",
       "author": "Mayo0x0",
       "url": "https://hb-app.store/switch/NXSimpleDownloader",
       "download": "https://switch.cdn.fortheusers.org/zips/NXSimpleDownloader.zip",
@@ -8656,7 +8780,7 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "0.7.23",
+      "version": "0.7.26",
       "author": "Papux200",
       "url": "https://hb-app.store/switch/SwitchFrameTap",
       "download": "https://switch.cdn.fortheusers.org/zips/SwitchFrameTap.zip",
@@ -8670,7 +8794,7 @@
       "type": "Juego homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "author": "Rodrigo Ferreira",
       "url": "https://hb-app.store/switch/SwitchHero",
       "download": "https://switch.cdn.fortheusers.org/zips/SwitchHero.zip",
@@ -8824,7 +8948,7 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "0.9.6",
+      "version": "1.0.0",
       "author": "dragonflylee",
       "url": "https://hb-app.store/switch/Switchfin",
       "download": "https://switch.cdn.fortheusers.org/zips/Switchfin.zip",
@@ -9230,7 +9354,7 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "2.6.4",
+      "version": "2.6.5",
       "author": "ppkantorski",
       "url": "https://hb-app.store/switch/UltrahandOverlay",
       "download": "https://switch.cdn.fortheusers.org/zips/UltrahandOverlay.zip",
@@ -12277,12 +12401,42 @@
       "status": "Publicado en HB App Store"
     },
     {
-      "id": "gbatemp-ead10a2cbab072",
-      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
+      "id": "gbatemp-98f8e8e41bcaf9",
+      "title": "Animal Crossing: City Folk Nintendo Switch Port (cf-decomp)",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
+      "discussion": "https://gbatemp.net/threads/animal-crossing-city-folk-nintendo-switch-port-cf-decomp.687573/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-842bd7ba5064f5",
+      "title": "VitaSim NX v1.0.0 – a port of The Sims 1 (PC) to the Nintendo Switch",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/vitasim-nx-v1-0-0-a-port-of-the-sims-1-pc-to-the-nintendo-switch.687551/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-04f12b95b92e2c",
+      "title": "Mario Kart DS - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0083a711cdc3a8",
+      "title": "NetherSX2 - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/nethersx2-switch-port.683038/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12293,6 +12447,86 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-54ca399ec27a3b",
+      "title": "[Release] Nexus USB HATS — Install and play Switch games from HDDs, SSDs and USB flash drives",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-nexus-usb-hats-install-and-play-switch-games-from-hdds-ssds-and-usb-flash-drives.685800/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0cea4a992286d4",
+      "title": "Atmosphere-NX - Custom Firmware in development by SciresM",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/atmosphere-nx-custom-firmware-in-development-by-sciresm.496832/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-cfe135186cd81d",
+      "title": "Angry Birds Epic: All Stars - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/angry-birds-epic-all-stars-switch-port.684031/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-5d301728fdc387",
+      "title": "[English Translation] BLADE ARCUS Rebellion from Shining — Nintendo Switch — Official PCTranslation Port + Translated Switch-Exclusive Content",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/english-translation-blade-arcus-rebellion-from-shining-nintendo-switch-official-pctranslation-port-translated-switch-exclusive-content.687566/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-7334d21f42527d",
+      "title": "Need For Speed: Most Wanted (2005) - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/need-for-speed-most-wanted-2005-switch-port.684784/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-cdc6549b07db82",
+      "title": "SSX Tricky (OpenTricky) Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/ssx-tricky-opentricky-switch-port.687004/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-e56fbdf63f7d50",
+      "title": "ARMSX2-NX Initial Release",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/armsx2-nx-initial-release.682645/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-ead10a2cbab072",
+      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12357,32 +12591,12 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-0cea4a992286d4",
-      "title": "Atmosphere-NX - Custom Firmware in development by SciresM",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/atmosphere-nx-custom-firmware-in-development-by-sciresm.496832/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-53875e35b2ff16",
       "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps (WIP)",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/release-3ds-nx-your-own-3ds-game-backups-as-native-switch-homebrew-apps-wip.687445/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-54ca399ec27a3b",
-      "title": "[Release] Nexus USB HATS — Install and play Switch games from HDDs, SSDs and USB flash drives",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-nexus-usb-hats-install-and-play-switch-games-from-hdds-ssds-and-usb-flash-drives.685800/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12903,16 +13117,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/release-call-of-duty-2003-united-offensive-nintendo-switch-native-port.685952/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-7334d21f42527d",
-      "title": "Need For Speed: Most Wanted (2005) - Switch Port",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/need-for-speed-most-wanted-2005-switch-port.684784/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
