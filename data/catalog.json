@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T13:53:30+00:00",
+    "generated_at": "2026-12-16T08:30:48+00:00",
     "sources": {
-      "SwitchPorts": "403 importados",
+      "SwitchPorts": "404 importados",
       "HB App Store": "519 importados",
       "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 82"
     },
@@ -11,12 +11,12 @@
     "covers_resolved": 25,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 1004,
+    "unique_records": 1005,
     "cover_breakdown": {
       "real_artwork": 25,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 462,
-      "visually_covered": 1004
+      "nx_flow_illustrations": 463,
+      "visually_covered": 1005
     }
   },
   "items": [
@@ -510,6 +510,18 @@
       "description": "Revisa la fuente original y sus requisitos."
     },
     {
+      "id": "switchports-8509c5598dc8a4",
+      "title": "🟢 Angry Birds Go!",
+      "type": "Port",
+      "platform": "Android 32bit",
+      "version": "1.0.0",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/WarriorCrystal/ABGoNX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
       "id": "switchports-14d1aee862fd41",
       "title": "🟢 Angry Birds Rio",
       "type": "Port",
@@ -898,7 +910,7 @@
       "title": "🟢 Mount & Blade: Warband",
       "type": "Port",
       "platform": "Android 32bit",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "updated": "",
       "source": "SwitchPorts",
       "url": "https://github.com/Kaays/warband_nx",
@@ -6489,7 +6501,7 @@
       "type": "Homebrew",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "author": "Jonathan8520",
       "url": "https://hb-app.store/switch/FlashNX",
       "download": "https://switch.cdn.fortheusers.org/zips/FlashNX.zip",
