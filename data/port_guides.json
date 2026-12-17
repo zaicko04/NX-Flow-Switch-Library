@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T05:48:41+00:00",
-    "port_count": 373,
-    "repositories": 371,
+    "generated_at": "2026-12-17T12:58:25+00:00",
+    "port_count": 374,
+    "repositories": 372,
     "statuses": {
-      "readme_verified": 371
+      "readme_verified": 372
     },
     "note": "Overclock details come from the authors; mentions are not evidence it is necessary.",
     "overclock_statuses": {
@@ -13,7 +13,7 @@
       "optional": 2,
       "not_required": 8,
       "mentioned": 43,
-      "not_documented": 315
+      "not_documented": 316
     }
   },
   "by_repo": {
@@ -990,7 +990,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-03T07:12:00+00:00"
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/FWGS/xash3d-fwgs": {
       "status": "readme_verified",
@@ -1974,7 +1974,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-03T07:12:00+00:00"
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/Thorhax/AvP-Gold-NX-Modern": {
       "status": "readme_verified",
@@ -2790,7 +2790,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-03T07:12:00+00:00"
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/aks796/projectdream_nx": {
       "status": "readme_verified",
@@ -3375,7 +3375,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-03T07:12:00+00:00"
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/etonedemid/zomboid-switch": {
       "status": "readme_verified",
@@ -3388,7 +3388,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-03T07:12:00+00:00"
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/evilHazzarD/ReHoMM4": {
       "status": "readme_verified",
@@ -3817,7 +3817,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-03T07:12:00+00:00"
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/kandowontu2/starfox-enhanced": {
       "status": "readme_verified",
@@ -3843,7 +3843,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "According to the author's console testing, the game runs at 60 FPS at stock clocks, and can even maintain 60 FPS in tested scenes at 607 MHz CPU / 151 MHz GPU. These are author-reported measurements, not a guarantee for every area, SD card or configuration. Loading and demanding scenes may cause dips.\nClock measurement note: by default, the port requests a temporary CPU boost while loading and a handheld GPU boost to 460.8 MHz. To test strictly at stock clocks or 607/151 without these requests, disable both in `/switch/jsrnx/config.ini`:",
       "overclock_source": "",
-      "checked_at": "2026-12-03T07:12:00+00:00"
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/lemasterxar5/tdkr_nx": {
       "status": "readme_verified",
@@ -4389,7 +4389,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-03T07:12:00+00:00"
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/simplePsyduck/SoulCalibur_nx": {
       "status": "readme_verified",
@@ -4429,6 +4429,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-10T02:57:57+00:00"
+    },
+    "https://github.com/slashieeee/megamangg_nx": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/slashieeee/megamangg_nx/blob/main/README.md",
+      "reason": "",
+      "overview": "",
+      "requirements": "",
+      "installation": "1. Download `megamanggnx.nro` from the Releases tab.\n2. Download the Modern Devices Android APK (`MegaMan-ModernDevices.apk`) from the official itch.io page:\n 👉 https://restart-team.itch.io/mega-man-re-geared-up\n3. Create `sd:/switch/megamangg/` on your Switch SD card and copy your files into it:\n\n4. Launch `megamanggnx.nro` from Homebrew Menu in title-takeover (full RAM) mode (hold `R` while launching a title, or install a forwarder).\nLogs are written to `sd:/switch/megamangg/debug.log`.\nSettings are saved to `sd:/switch/megamangg/options.txt`.",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-17T12:58:25+00:00"
     },
     "https://github.com/sodasoba1/Cho-Ren-Cha-NX": {
       "status": "readme_verified",
