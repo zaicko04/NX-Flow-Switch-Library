@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T05:17:27+00:00",
+    "generated_at": "2026-12-18T12:40:13+00:00",
     "sources": {
       "SwitchPorts": "405 importados",
       "HB App Store": "519 importados",
@@ -5267,12 +5267,12 @@
       "type": "Utilidad",
       "platform": "Nintendo Switch",
       "source": "HB App Store",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "author": "chatelp",
       "url": "https://hb-app.store/switch/ACNH-Power-Pockets",
       "download": "https://switch.cdn.fortheusers.org/zips/ACNH-Power-Pockets.zip",
       "icon": "https://switch.cdn.fortheusers.org/packages/ACNH-Power-Pockets/icon.png",
-      "description": "Edits the pocket slots (20, 30 or 40, as many as you have unlocked), Bells, Nook Miles and the house loan of the primary resident, directly on the console. Fork of ACNH Save Editor by cbreezy210: the save engine is his, the interface is new.\n\n- Pick an item once, then each press of Y drops it in the next empty slot. Occupied slots are never overwritten.\n- Every change is staged and shown in a Review screen (before > after); nothing is written until you press Apply.\n- Quantities stop at each item's real stack limit; about 10,500 items that never stack are marked 1/slot.\n- 69 built-in favorites, plus your own, managed in the app.\n- Turnips panel: this week's Stalk Market prices, read from the save (read-only).\n- Integrity hashes recomputed and checked before every write; SD backups before every write and a pre-edit backup.\n\nWARNING: this app writes to your save. Back up your save with JKSV or Checkpoint first, and use it offline. Launch it by holding R while starting Animal Crossing (tit",
+      "description": "Edits the pocket slots (20, 30 or 40, as many as you have unlocked), Bells, Nook Miles and the house loan of the primary resident, directly on the console. Fork of ACNH Save Editor by cbreezy210: the save engine is his, the interface is new.\n\n- New in 1.4.0, lists from catalogue.ac: send your lists from your phone over your own Wi-Fi (the console serves a small page and shows a 4-digit code), then fill your pockets with what a list still needs.\n- Pick an item once, then each press of Y drops it in the next empty slot. Occupied slots are never overwritten.\n- Every change is staged and shown in a Review screen (before > after); nothing is written until you press Apply.\n- Quantities stop at each item's real stack limit; about 10,500 items that never stack are marked 1/slot.\n- 69 built-in favorites, plus your own, managed in the app.\n- Catalog: search by name or hex ID, browse 113 collections (styles such as Japanese, furniture series, HHA themes, clothing styles and themes) and filter by ",
       "status": "Publicado en HB App Store"
     },
     {
