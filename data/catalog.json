@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T11:59:28+00:00",
+    "generated_at": "2026-12-19T17:00:28+00:00",
     "sources": {
       "SwitchPorts": "405 importados",
       "HB App Store": "519 importados",
-      "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 94"
+      "GBAtemp": "109 importados"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
     "covers_checked_at": "2026-12-19T05:06:47+00:00",
     "covers_resolved": 25,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 1018,
+    "unique_records": 1021,
     "cover_breakdown": {
       "real_artwork": 25,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 476,
-      "visually_covered": 1018
+      "nx_flow_illustrations": 479,
+      "visually_covered": 1021
     }
   },
   "items": [
@@ -12425,12 +12425,102 @@
       "status": "Publicado en HB App Store"
     },
     {
-      "id": "gbatemp-f35e4d0d4839c5",
-      "title": "[Release] Toronja Loader - load your 3DS backups as native games directly on your console (WIP)",
+      "id": "gbatemp-ead10a2cbab072",
+      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-toronja-loader-load-your-3ds-backups-as-native-games-directly-on-your-console-wip.687698/",
+      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-384f3db70d5327",
+      "title": "Fallout: New Vegas (360 Ver.) - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/fallout-new-vegas-360-ver-switch-port.687243/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-7e89e6a7e1a3f4",
+      "title": "[Release] Starboard - 3DS-to-Switch Static Recompiler + Super Mario 3D Land (1080p60)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-starboard-3ds-to-switch-static-recompiler-super-mario-3d-land-1080p60.687614/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-b588f6c6512136",
+      "title": "[Release] RimWorld on Nintendo Switch — Colony-NX Beta 1",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-rimworld-on-nintendo-switch-colony-nx-beta-1.687727/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-cfe135186cd81d",
+      "title": "Angry Birds Epic: All Stars - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/angry-birds-epic-all-stars-switch-port.684031/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-7f781893d548bc",
+      "title": "SSX3 native switch port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/ssx3-native-switch-port.686920/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-54ca399ec27a3b",
+      "title": "[Release] Nexus USB HATS — Install and play Switch games from HDDs, SSDs and USB flash drives",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-nexus-usb-hats-install-and-play-switch-games-from-hdds-ssds-and-usb-flash-drives.685800/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-438f0e20324667",
+      "title": "GTA 3 Mobile - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/gta-3-mobile-switch-port.683969/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-6b317c6864a98c",
+      "title": "Half-life 2 Port port builder for switch using source engine from Portal Companion Collection",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/half-life-2-port-port-builder-for-switch-using-source-engine-from-portal-companion-collection.687735/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-53875e35b2ff16",
+      "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps (WIP)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-3ds-nx-your-own-3ds-game-backups-as-native-switch-homebrew-apps-wip.687445/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12445,22 +12535,42 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-ead10a2cbab072",
-      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
+      "id": "gbatemp-744b23add27531",
+      "title": "Splinter Cell Blacklist Wii U - Port",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
+      "discussion": "https://gbatemp.net/threads/splinter-cell-blacklist-wii-u-port.687166/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-7e89e6a7e1a3f4",
-      "title": "[Release] Starboard - 3DS-to-Switch Static Recompiler + Super Mario 3D Land (1080p60)",
+      "id": "gbatemp-aa8944da2a1825",
+      "title": "Ultimate Switch Port Thread",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-starboard-3ds-to-switch-static-recompiler-super-mario-3d-land-1080p60.687614/",
+      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-78ed9cccc4df6c",
+      "title": "[Release] Twilight Princess on Switch: Dusklight \"Alek's Ultimate NX Edition\" 1.0.0 (deko3d, PC mods, co-op, cross-save)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-twilight-princess-on-switch-dusklight-aleks-ultimate-nx-edition-1-0-0-deko3d-pc-mods-co-op-cross-save.685740/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-f35e4d0d4839c5",
+      "title": "[Release] Toronja Loader - load your 3DS backups as native games directly on your console (WIP)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-toronja-loader-load-your-3ds-backups-as-native-games-directly-on-your-console-wip.687698/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12555,16 +12665,6 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-78ed9cccc4df6c",
-      "title": "[Release] Twilight Princess on Switch: Dusklight \"Alek's Ultimate NX Edition\" 1.0.0 (deko3d, PC mods, co-op, cross-save)",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-twilight-princess-on-switch-dusklight-aleks-ultimate-nx-edition-1-0-0-deko3d-pc-mods-co-op-cross-save.685740/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-842bd7ba5064f5",
       "title": "VitaSim NX v1.0.0 – a port of The Sims 1 (PC) to the Nintendo Switch",
       "type": "Comunidad",
@@ -12575,62 +12675,12 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-744b23add27531",
-      "title": "Splinter Cell Blacklist Wii U - Port",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/splinter-cell-blacklist-wii-u-port.687166/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-ea53cebbe69dcf",
       "title": "OpenArenaNX - OpenArena port for Nintendo Switch",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/openarenanx-openarena-port-for-nintendo-switch.601188/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-7f781893d548bc",
-      "title": "SSX3 native switch port",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/ssx3-native-switch-port.686920/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-54ca399ec27a3b",
-      "title": "[Release] Nexus USB HATS — Install and play Switch games from HDDs, SSDs and USB flash drives",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-nexus-usb-hats-install-and-play-switch-games-from-hdds-ssds-and-usb-flash-drives.685800/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-53875e35b2ff16",
-      "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps (WIP)",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-3ds-nx-your-own-3ds-game-backups-as-native-switch-homebrew-apps-wip.687445/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-384f3db70d5327",
-      "title": "Fallout: New Vegas (360 Ver.) - Switch Port",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/fallout-new-vegas-360-ver-switch-port.687243/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12715,32 +12765,12 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-aa8944da2a1825",
-      "title": "Ultimate Switch Port Thread",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-0cea4a992286d4",
       "title": "Atmosphere-NX - Custom Firmware in development by SciresM",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/atmosphere-nx-custom-firmware-in-development-by-sciresm.496832/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-cfe135186cd81d",
-      "title": "Angry Birds Epic: All Stars - Switch Port",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/angry-birds-epic-all-stars-switch-port.684031/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
