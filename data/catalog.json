@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T17:00:28+00:00",
+    "generated_at": "2026-12-19T21:14:28+00:00",
     "sources": {
-      "SwitchPorts": "405 importados",
+      "SwitchPorts": "406 importados",
       "HB App Store": "519 importados",
-      "GBAtemp": "109 importados"
+      "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 97"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
     "covers_checked_at": "2026-12-19T05:06:47+00:00",
     "covers_resolved": 25,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 1021,
+    "unique_records": 1022,
     "cover_breakdown": {
       "real_artwork": 25,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 479,
-      "visually_covered": 1021
+      "nx_flow_illustrations": 480,
+      "visually_covered": 1022
     }
   },
   "items": [
@@ -4698,6 +4698,19 @@
       "url": "https://github.com/VLPLAY-Games/openQ4_S",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos."
+    },
+    {
+      "id": "switchports-2104b042ab4e10",
+      "title": "🟢 RimWorld",
+      "type": "Port",
+      "platform": "PC",
+      "version": "0.20.23-beta.1",
+      "updated": "",
+      "source": "SwitchPorts",
+      "url": "https://github.com/Lazzarov/Colony-NX",
+      "status": "Catalogado",
+      "description": "Revisa la fuente original y sus requisitos.",
+      "discussion": "https://gbatemp.net/threads/release-rimworld-on-nintendo-switch-colony-nx-beta-1.687727/"
     },
     {
       "id": "switchports-057b1963d764ab",

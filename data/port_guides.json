@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T17:00:28+00:00",
-    "port_count": 374,
-    "repositories": 372,
+    "generated_at": "2026-12-19T21:14:28+00:00",
+    "port_count": 375,
+    "repositories": 373,
     "statuses": {
-      "readme_verified": 372
+      "readme_verified": 373
     },
     "note": "Overclock details come from the authors; mentions are not evidence it is necessary.",
     "overclock_statuses": {
@@ -13,7 +13,7 @@
       "optional": 2,
       "not_required": 8,
       "mentioned": 43,
-      "not_documented": 316
+      "not_documented": 317
     }
   },
   "by_repo": {
@@ -1172,7 +1172,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-05T20:27:00+00:00"
+      "checked_at": "2026-12-19T21:14:28+00:00"
     },
     "https://github.com/JohnUzoka/horizon-nx": {
       "status": "readme_verified",
@@ -1277,6 +1277,19 @@
       "overclock_notes": "",
       "overclock_source": "",
       "checked_at": "2026-12-18T12:40:14+00:00"
+    },
+    "https://github.com/Lazzarov/Colony-NX": {
+      "status": "readme_verified",
+      "readme_url": "https://github.com/Lazzarov/Colony-NX/blob/main/README.md",
+      "reason": "",
+      "overview": "An unofficial port of RimWorld for Nintendo Switch\n\n Play on the console with a controller or the touchscreen. No PC connection needed after setup.",
+      "requirements": "",
+      "installation": "You'll need a Windows x64 PC, a homebrew-capable Switch with DBI, and about 1 GB free on your microSD card for the game, cache and saves.\n\n1. Download Colony-NX-Installer.exe and open it. It checks Steam libraries automatically. If needed, choose the folder containing `RimWorld.exe`.\n2. Select Create ZIP. When verification finishes, click Show in folder. Your PC installation stays unchanged.\n3. Extract the ZIP to the root of your microSD card. Merge the `switch` folder with the one already there. Keep the existing `User` folder.\n4. In DBI, select `RimWorld.nsp` and press X → Install. Launch RimWorld from HOME",
+      "editions": "",
+      "overclock_status": "not_documented",
+      "overclock_notes": "",
+      "overclock_source": "",
+      "checked_at": "2026-12-19T21:14:28+00:00"
     },
     "https://github.com/Ligux01/Psychonauts-nx": {
       "status": "readme_verified",
@@ -1861,7 +1874,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-05T20:27:00+00:00"
+      "checked_at": "2026-12-19T21:14:28+00:00"
     },
     "https://github.com/PalindromicBreadLoaf/LegacyOfDockness": {
       "status": "readme_verified",
@@ -2504,7 +2517,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-05T20:27:00+00:00"
+      "checked_at": "2026-12-19T21:14:28+00:00"
     },
     "https://github.com/Zumoly/samurai-ii-android-nx": {
       "status": "readme_verified",
