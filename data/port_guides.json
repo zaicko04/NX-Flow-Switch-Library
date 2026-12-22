@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T13:56:52+00:00",
+    "generated_at": "2026-12-22T23:02:48+00:00",
     "port_count": 375,
     "repositories": 373,
     "statuses": {
@@ -3479,7 +3479,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "NX Options Performance → Clock Profile does not apply Horizon clocks yet. For the game to\nrun well today, use a sys-clk profile (or an\nequivalent clock tool) along these lines:\n\n| Clock | Value |\n|---|---|\n| CPU | 1785 MHz |\n| GPU | 768 MHz |\n| Memory | 1600 MHz |\n\nThose are the clocks I've been using. There is likely headroom to run lower later; but I don't know when I'll be able to do that.",
       "overclock_source": "",
-      "checked_at": "2026-12-08T18:18:34+00:00"
+      "checked_at": "2026-12-22T23:02:48+00:00"
     },
     "https://github.com/guiwege/jetforcegemini-nx": {
       "status": "readme_verified",
