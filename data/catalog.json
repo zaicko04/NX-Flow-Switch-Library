@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T13:41:52+00:00",
+    "generated_at": "2026-12-25T22:51:19+00:00",
     "sources": {
       "SwitchPorts": "406 importados",
       "HB App Store": "519 importados",
-      "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 97"
+      "GBAtemp": "110 importados"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
     "covers_checked_at": "2026-12-25T13:41:52+00:00",
     "covers_resolved": 25,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 1022,
+    "unique_records": 1028,
     "cover_breakdown": {
       "real_artwork": 25,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 480,
-      "visually_covered": 1022
+      "nx_flow_illustrations": 486,
+      "visually_covered": 1028
     }
   },
   "items": [
@@ -12438,12 +12438,132 @@
       "status": "Publicado en HB App Store"
     },
     {
+      "id": "gbatemp-cce9e14de6bfd6",
+      "title": "[Release] Starboard - 3DS-to-Switch Static Recompiler & Native Ports (1080p60)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-starboard-3ds-to-switch-static-recompiler-native-ports-1080p60.687614/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0cf04d7730e615",
+      "title": "Bloody Roar Extreme (Xbox) Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/bloody-roar-extreme-xbox-switch-port.686195/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
       "id": "gbatemp-ead10a2cbab072",
       "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-aa8944da2a1825",
+      "title": "Ultimate Switch Port Thread",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-518864c6670626",
+      "title": "Spider-Man: Web of Shadows NX (XBOX 360)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/spider-man-web-of-shadows-nx-xbox-360.687976/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-87064929a85e80",
+      "title": "[Release] Freekstyle NX - native Switch port of the PS2 motocross game (bring your own PAL disc)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-freekstyle-nx-native-switch-port-of-the-ps2-motocross-game-bring-your-own-pal-disc.687896/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-b604f21d562bee",
+      "title": "[Release] Switch Frame Tap - stream Switch games to your PC over USB at native 1080p 60fps (no capture card)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-switch-frame-tap-stream-switch-games-to-your-pc-over-usb-at-native-1080p-60fps-no-capture-card.684843/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-27f02528d0d9fb",
+      "title": "[Release] ToolNx - See the state of your Switch at a glance (beta)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-toolnx-see-the-state-of-your-switch-at-a-glance-beta.687979/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-531fbcd97ae204",
+      "title": "Guardian Heroes (XBLA, Xbox 360) for Switch: static recompilation port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/guardian-heroes-xbla-xbox-360-for-switch-static-recompilation-port.685995/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-5d301728fdc387",
+      "title": "[English Translation] BLADE ARCUS Rebellion from Shining — Nintendo Switch — Official PCTranslation Port + Translated Switch-Exclusive Content",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/english-translation-blade-arcus-rebellion-from-shining-nintendo-switch-official-pctranslation-port-translated-switch-exclusive-content.687566/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-427ca62c13950e",
+      "title": "Ultimate Marvel vs Capcom 3 NX (XBOX 360 ver)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/ultimate-marvel-vs-capcom-3-nx-xbox-360-ver.686870/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-40497deb312013",
+      "title": "Post homebrew ideas, suggestions, requests here",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/post-homebrew-ideas-suggestions-requests-here.514524/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-a17e012f8cb648",
+      "title": "Patches/Option Files for PES 2013 Native Nintendo Switch Port (Xbox360)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/patches-option-files-for-pes-2013-native-nintendo-switch-port-xbox360.687862/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12554,16 +12674,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/splinter-cell-blacklist-wii-u-port.687166/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-aa8944da2a1825",
-      "title": "Ultimate Switch Port Thread",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12728,16 +12838,6 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-427ca62c13950e",
-      "title": "Ultimate Marvel vs Capcom 3 NX (XBOX 360 ver)",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/ultimate-marvel-vs-capcom-3-nx-xbox-360-ver.686870/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-ecbde1b9dc1415",
       "title": "[Release] RLVM-NX - RealLive Visual Novel Engine Port",
       "type": "Comunidad",
@@ -12784,16 +12884,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/atmosphere-nx-custom-firmware-in-development-by-sciresm.496832/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-5d301728fdc387",
-      "title": "[English Translation] BLADE ARCUS Rebellion from Shining — Nintendo Switch — Official PCTranslation Port + Translated Switch-Exclusive Content",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/english-translation-blade-arcus-rebellion-from-shining-nintendo-switch-official-pctranslation-port-translated-switch-exclusive-content.687566/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12898,16 +12988,6 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-531fbcd97ae204",
-      "title": "Guardian Heroes (XBLA, Xbox 360) for Switch: static recompilation port",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/guardian-heroes-xbla-xbox-360-for-switch-static-recompilation-port.685995/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-105522299c6d45",
       "title": "Banjo Kazooie Nuts & Bolts (reNut) - Switch Port",
       "type": "Comunidad",
@@ -12944,16 +13024,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/resident-evil-code-veronica-x-nx-port-ps2.686504/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-40497deb312013",
-      "title": "Post homebrew ideas, suggestions, requests here",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/post-homebrew-ideas-suggestions-requests-here.514524/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -13104,16 +13174,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/7th-heaven-nx-pc-mods-manager-for-ff7-switch.686158/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-0cf04d7730e615",
-      "title": "Bloody Roar Extreme (Xbox) Switch Port",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/bloody-roar-extreme-xbox-switch-port.686195/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
