@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T05:40:32+00:00",
+    "generated_at": "2026-12-27T13:11:28+00:00",
     "sources": {
       "SwitchPorts": "406 importados",
       "HB App Store": "519 importados",
-      "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 103"
+      "GBAtemp": "118 importados"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
     "covers_checked_at": "2026-12-26T21:46:33+00:00",
     "covers_resolved": 25,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 1028,
+    "unique_records": 1038,
     "cover_breakdown": {
       "real_artwork": 25,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 486,
-      "visually_covered": 1028
+      "nx_flow_illustrations": 496,
+      "visually_covered": 1038
     }
   },
   "items": [
@@ -12438,12 +12438,52 @@
       "status": "Publicado en HB App Store"
     },
     {
+      "id": "gbatemp-ead10a2cbab072",
+      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-b0018966c031cd",
+      "title": "[WIP] nds-nx: Nintendo DS games as native Switch homebrew (static recompilation, inspired by 3ds-nx)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/wip-nds-nx-nintendo-ds-games-as-native-switch-homebrew-static-recompilation-inspired-by-3ds-nx.687832/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-bea30718c1e8d6",
+      "title": "[Release] Lost Planet 2 for Nintendo Switch | LP2-nx",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-lost-planet-2-for-nintendo-switch-lp2-nx.687804/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
       "id": "gbatemp-cce9e14de6bfd6",
       "title": "[Release] Starboard - 3DS-to-Switch Static Recompiler & Native Ports (1080p60)",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/release-starboard-3ds-to-switch-static-recompiler-native-ports-1080p60.687614/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-2182bf27b9241c",
+      "title": "[Release] 8-player split screen for Mario Kart 8 Deluxe on the original Switch (mk8dx-8p)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-8-player-split-screen-for-mario-kart-8-deluxe-on-the-original-switch-mk8dx-8p.687930/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12458,12 +12498,32 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-ead10a2cbab072",
-      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
+      "id": "gbatemp-cd3413e83b8b46",
+      "title": "[Release] Adventure Run NX - native Switch port of Beetle Adventure Racing (N64)",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
+      "discussion": "https://gbatemp.net/threads/release-adventure-run-nx-native-switch-port-of-beetle-adventure-racing-n64.687952/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-71c79d897dcb66",
+      "title": "[Release] mkxp-z Switch – A new native RPG Maker player for Nintendo Switch with ZIP games support",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-mkxp-z-switch-a-new-native-rpg-maker-player-for-nintendo-switch-with-zip-games-support.686975/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-f41b527fe66726",
+      "title": "Preliminary list of updated homebrew apps and tools for FW 21.0.0 | AMS 1.10.0 | Please add your findings!!!",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/preliminary-list-of-updated-homebrew-apps-and-tools-for-fw-21-0-0-ams-1-10-0-please-add-your-findings.677217/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12474,6 +12534,56 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-b1cec9a6b6370f",
+      "title": "NX Pilot — Automate tests on a real Switch from macOS, Windows or Linux",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/nx-pilot-automate-tests-on-a-real-switch-from-macos-windows-or-linux.687913/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-2fed6e886c6326",
+      "title": "Yet another port of Descent and Descent II to the Nintendo Switch (by Cluster)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/yet-another-port-of-descent-and-descent-ii-to-the-nintendo-switch-by-cluster.687884/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0591d178538a3d",
+      "title": "Switch Ports Daily — every unofficial Switch game port, verified, updated twice a day",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-c6fa88031fe892",
+      "title": "[Release] Emerald NX – Native Pokémon Emerald port for Nintendo Switch (3D voxel mode, single-screen UI, 720p/1080p)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-emerald-nx-native-pokemon-emerald-port-for-nintendo-switch-3d-voxel-mode-single-screen-ui-720p-1080p.686974/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-286e5d33f714fb",
+      "title": "NX Translate – install and update fan translations on the Switch (Polish now, looking for other languages)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/nx-translate-install-and-update-fan-translations-on-the-switch-polish-now-looking-for-other-languages.688031/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12744,16 +12854,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/animal-crossing-city-folk-nintendo-switch-port-cf-decomp.687573/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-0591d178538a3d",
-      "title": "Switch Ports Daily — every unofficial Switch game port, verified, updated twice a day",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
