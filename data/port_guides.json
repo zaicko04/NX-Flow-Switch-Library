@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T06:22:03+00:00",
+    "generated_at": "2026-12-28T22:24:34+00:00",
     "port_count": 375,
     "repositories": 373,
     "statuses": {
@@ -11,9 +11,9 @@
       "required": 0,
       "recommended": 3,
       "optional": 2,
-      "not_required": 7,
+      "not_required": 8,
       "mentioned": 43,
-      "not_documented": 318
+      "not_documented": 317
     }
   },
   "by_repo": {
@@ -210,7 +210,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "- `boot.config`: On first launch, the wrapper automatically checks `assets/bin/Data/boot.config` and sets `memorysetup-main-allocator-mimalloc-enabled=0` for Switch memory compatibility. Make sure the SD card is writable. > - Automatic Safe Clocks: Once past initial boot loading, the loader applies CPU `1224 MHz` / Handheld GPU `460.8 MHz` / Stock RAM (`EMC` untouched) via `clkrst` (keeping Docked `768 MHz` GPU untouched), and restores stock clocks on exit or sleep.",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/BanhMi93P/wod-nx": {
       "status": "readme_verified",
@@ -223,7 +223,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "Playable 3D Combat at Stock Clock: Achieves `35–55 FPS` at `1280×720` stock clock; defaults to `1152×648` (`ocmode=stock`, `fps=60`) for extra GPU headroom. - Vulkan Rendering via Mesa NVK: Translates Unity's Vulkan backend onto Nintendo Switch hardware via Mesa 26.2.4 NVK with persistent shader disk caching.",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/BirdSentinel/rvgl-for-switch": {
       "status": "readme_verified",
@@ -262,7 +262,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/ChanseyIsTheBest/MBHaxe-Switch": {
       "status": "readme_verified",
@@ -951,7 +951,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "CBFD-NX is an unofficial Conker's Bad Fur Day recompilation for Nintendo Switch. Features 60FPS at 720p portable/1080p docked at stock clocks, widescreen support, graphical enhancements (some of these are heavy and might break the game, use at your own discretion), texture pack, RetroAchievements, rumble. Requires your own ROM.",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/DomazinUS/RaceWave46-Switch": {
       "status": "readme_verified",
@@ -1235,9 +1235,9 @@
       "installation": "1. Download `warbandnx.nro` from the Releases page.\n2. Put the files on the SD card like this:\n\n3. Install the forwarder: in sphaira, go to Homebrew → Mount & Blade: Warband → Install Forwarder.\n Started from the homebrew menu (album or title override), the NRO only shows these instructions: the\n 32-bit game program has to be installed into its own HOME-menu icon.\n4. Start the new Mount & Blade: Warband icon on the HOME menu.\n5. The first start takes a while. It unpacks the game's libraries from the APK and extracts both OBBs\n (they are FAT disk images) into `obb/main/` and `obb/patch/`, with a progress bar. Later starts skip this.",
       "editions": "",
       "overclock_status": "mentioned",
-      "overclock_notes": "An unofficial native homebrew port of the 32-bit Android release of Warband, which plays at stock clocks. \nVersion: 1.0.0. The full campaign is playable at the console's stock clocks. - Languages: English, English (UK), German, French, Spanish, Polish, Czech, Hungarian, Turkish.\n| Touch screen | On / Off | | | CPU / GPU / RAM clock | Stock or higher | Stock is what the port is made for. Higher clocks are there for those who want them. | | CPU boost when loading | On / Off | 1785 MHz only during long frames (loading, saving). |\nSaving takes about a second, because the game builds the whole save file in one go",
+      "overclock_notes": "An unofficial native homebrew port of the 32-bit Android release of Warband, which plays at stock clocks. \nVersion: 1.0.3. The full campaign is playable at the console's stock clocks. - Languages: English, English (UK), German, French, Spanish, Polish, Czech, Hungarian, Turkish.\nTaken on a Switch Lite at stock clocks, with the 60 FPS limit. The number in the corner is Status Monitor's FPS counter (through SaltyNX).\n| Resolution | Auto, 720p, 1080p | Auto: 1080p if docked when the game starts, 720p in handheld. | | Frame rate limit | 30 / 60 FPS | 30 is the game's own. 60 is smoother where the console keeps up; big battles and the world map can dip below it at stock clocks",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/KawaiiBunga/BattleShipNX": {
       "status": "readme_verified",
@@ -3434,13 +3434,13 @@
       "readme_url": "https://github.com/fildicio/kh358-nx/blob/main/README.md",
       "reason": "",
       "overview": "",
-      "requirements": "",
-      "installation": "1. Extract the game's data with upstream's tools on your PC:\n `python3 tools/extractdata.py /path/to/game.nds`\n2. Copy `khdays.nro`, `data/` and optional `mods/` to `sdmc:/switch/khdays/`.\n3. Hold R while starting any game (title takeover) and pick `khdays` in hbmenu.\n Not from the Album: it gets too little memory there.\n\nSettings are in `sdmc:/switch/khdays/settings.ini`, written with defaults on the first run.\nReport problems in the issues with\n`sdmc:/switch/khdays/present.log`.",
+      "requirements": "A computer with macOS or Linux. On Windows, use WSL 2\n and run every command below in its terminal. Only macOS has been tested.\nDocker, installed and running.\ngit, and Python 3.11 or newer for step 5.\nAbout 10 GB of free disk space (the Docker image alone is 5.5 GB) and an internet connection for the\n first build.\nYour own copy of the game as a `.nds` file, European or US version.\nA Switch that runs homebrew, and its SD card.",
+      "installation": "1. Copy the files to the SD card like this:\n\n The game makes `saves/`, `settings.ini`, `present.log` and `logs/` itself.\n2. Start it.\nNRO: hold R while you start any game, then pick `khdays` in hbmenu. Do not start it from the\n Album: homebrew gets too little memory there.\nNSP: install it with your usual installer and start it from the home screen. It still needs the\n `data/` folder above.\n3. Change settings if you want to. The first start writes `settings.ini`, with a comment on every\n setting. Quit the game, edit the file, and start again.",
       "editions": "",
-      "overclock_status": "not_documented",
-      "overclock_notes": "",
+      "overclock_status": "not_required",
+      "overclock_notes": "Performance. The field runs at about 30 fps at best, and drops below that in heavy scenes in handheld. The goal is a steady 30 fps without overclocking (`fastclocks` is off by default). There is no 60 fps.\n| `autosave` | on | Write file 99 after a cleared mission | | `fastclocks` | off | On: CPU 1785, GPU 384, memory 1600 MHz (an overclock) | | `hdgraphics` | on | Use the mods' models and textures |",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/gabryboy12-ai/StarCraft64-NX": {
       "status": "readme_verified",
@@ -3544,7 +3544,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/hazevauks/smashhit_nx": {
       "status": "readme_verified",
@@ -4259,7 +4259,7 @@
       "overclock_status": "mentioned",
       "overclock_notes": "🔨 The whole game from the eagler-touhou TH14 runtime: Reimu, Marisa and Sakuya with both of their shot types, Game Start, Extra Start, Practice, Spell Practice and replays. 🧊 Full speed on stock clocks. Stage 1 on Lunatic holds 60 fps: the drawing programs the game uses most are built behind the loading screen, and the game runs exactly one tick per screen refresh, so a slow frame never snowballs into catch-up ticks. 🔊 Clean sound. Music and sound effects play without crackle: three audio buffers stay queued and the music is read ahead from `thbgm.dat` on another CPU core.",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/saekaze/th15-switch": {
       "status": "readme_verified",
@@ -4467,7 +4467,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/sodasoba1/salamander_nx": {
       "status": "readme_verified",
@@ -4480,7 +4480,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/souldbminerr/0ad-switch": {
       "status": "readme_verified",
@@ -4818,7 +4818,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/xflipperkast/papascluckeria_nx": {
       "status": "readme_verified",
@@ -4831,7 +4831,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/xflipperkast/papaspaleteria_nx": {
       "status": "readme_verified",
@@ -4844,7 +4844,7 @@
       "overclock_status": "not_documented",
       "overclock_notes": "",
       "overclock_source": "",
-      "checked_at": "2026-12-14T13:58:59+00:00"
+      "checked_at": "2026-12-28T22:24:34+00:00"
     },
     "https://github.com/xflipperkast/pou_nx": {
       "status": "readme_verified",

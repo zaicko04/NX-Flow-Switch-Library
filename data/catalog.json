@@ -1,21 +1,21 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T06:22:02+00:00",
+    "generated_at": "2026-12-28T22:24:30+00:00",
     "sources": {
       "SwitchPorts": "406 importados",
       "HB App Store": "519 importados",
       "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 113"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
-    "covers_checked_at": "2026-12-27T22:13:53+00:00",
-    "covers_resolved": 25,
+    "covers_checked_at": "2026-12-28T22:24:30+00:00",
+    "covers_resolved": 46,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
     "unique_records": 1038,
     "cover_breakdown": {
-      "real_artwork": 25,
+      "real_artwork": 46,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 496,
+      "nx_flow_illustrations": 475,
       "visually_covered": 1038
     }
   },
@@ -3144,7 +3144,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/cheviman/outrunners-port",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/MAME/Named_Boxarts/OutRunners%20%28World%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-f28e04158137a8",
@@ -3196,7 +3198,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/cheviman/tmnt-port",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/MAME/Named_Boxarts/Teenage%20Mutant%20Ninja%20Turtles%20%28PlayChoice-10%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-772d330f2f407b",
@@ -3208,7 +3212,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/cheviman/simpsons-port",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/MAME/Named_Boxarts/The%20Simpsons%20%282%20Players%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-41fd365edd7372",
@@ -3220,7 +3226,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/Thorhax/Simpsons-NX-Modern",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/MAME/Named_Boxarts/The%20Simpsons%20%282%20Players%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-2a12f48011d448",
@@ -3259,7 +3267,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/Eladerino/phantom-tracks-nx",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20DS/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Phantom%20Hourglass%20%28USA%29%20%28DPAD%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-1bb65827de5808",
@@ -3271,7 +3281,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/fildicio/kh358-nx",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20DS/Named_Boxarts/Kingdom%20Hearts%20-%20358-2%20Days%20%28USA%29%20%28En%2CFr%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-473e2c8a9380c2",
@@ -3284,7 +3296,9 @@
       "url": "https://github.com/xflipperkast/MKDS_RE_NX",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/"
+      "discussion": "https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20DS/Named_Boxarts/Mario%20Kart%20DS%20%28USA%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-47d97c33489b57",
@@ -3310,7 +3324,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/FurryLilManChild/SonicRush-nx",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%20DS/Named_Boxarts/Sonic%20Rush%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-619dc705750abe",
@@ -3432,7 +3448,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/guiwege/jetforcegemini-nx",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Jet%20Force%20Gemini%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-456e86780cbc6c",
@@ -3460,7 +3478,9 @@
       "url": "https://github.com/reflex909/2ship2harkinian-Switch",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/"
+      "discussion": "https://gbatemp.net/threads/2ship2harkinian-switch-port-gyro-and-rumble-support.683491/",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Majora%27s%20Mask%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-2c1096fd3bfd3d",
@@ -3473,7 +3493,9 @@
       "url": "https://github.com/timschneeb/Shipwright-Switch/",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/ocarina-of-time-switch-port-ship-of-harkinian.630367/"
+      "discussion": "https://gbatemp.net/threads/ocarina-of-time-switch-port-ship-of-harkinian.630367/",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-00178c20d3d825",
@@ -3514,7 +3536,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/guiwege/goemon64recomp-nx",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Mystical%20Ninja%20Starring%20Goemon%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-72c92630b79575",
@@ -3582,7 +3606,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/D35P4C1T0/snowboardkids2-recomp-switch",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Snowboard%20Kids%202%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-bdeb25f11eaf73",
@@ -3618,7 +3644,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/FurryLilManChild/rs64-nx",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Star%20Wars%20-%20Rogue%20Squadron%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-85ecf43060e5c3",
@@ -3630,7 +3658,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/Parm-1/ghostship-deko3d",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Super%20Mario%2064%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-114fb6c6463e73",
@@ -3643,7 +3673,9 @@
       "url": "https://github.com/HarbourMasters/Ghostship",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/super-mario-64-gets-a-new-pc-port-from-the-harbour-masters-team.678985/"
+      "discussion": "https://gbatemp.net/threads/super-mario-64-gets-a-new-pc-port-from-the-harbour-masters-team.678985/",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Nintendo%2064/Named_Boxarts/Super%20Mario%2064%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-8dbda9809e992f",
@@ -3801,7 +3833,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/mrOt4/babel-recomp",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Illusion%20of%20Gaia%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-78ff670e2654c9",
@@ -3829,7 +3863,9 @@
       "url": "https://github.com/Thorhax/MegaManX-NX",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/megaman-x-recomp-nx.685184/"
+      "discussion": "https://gbatemp.net/threads/megaman-x-recomp-nx.685184/",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Mega%20Man%20X%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-a7363e917bb4b7",
@@ -3841,7 +3877,9 @@
       "source": "SwitchPorts",
       "url": "https://github.com/Thorhax/SecretOfEvermore-NX",
       "status": "Catalogado",
-      "description": "Revisa la fuente original y sus requisitos."
+      "description": "Revisa la fuente original y sus requisitos.",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Secret%20of%20Evermore%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-69176aae48f0a0",
@@ -3869,7 +3907,9 @@
       "url": "https://github.com/simplePsyduck/SuperMarioAllStars-NX",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/super-mario-all-stars-for-nintendo-switch-true-widescreen-co-op-multiplayer-msu-1-support-cheats-achievements-more.686444/"
+      "discussion": "https://gbatemp.net/threads/super-mario-all-stars-for-nintendo-switch-true-widescreen-co-op-multiplayer-msu-1-support-cheats-achievements-more.686444/",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Mario%20All-Stars%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-c365756b58c718",
@@ -3882,7 +3922,9 @@
       "url": "https://gitlab.com/wiredlainn/wide-snes-NX",
       "status": "Catalogado",
       "description": "Revisa la fuente original y sus requisitos.",
-      "discussion": "https://gbatemp.net/threads/super-mario-world-16-9-wide-snes-port-for-the-nintendo-switch.686814/"
+      "discussion": "https://gbatemp.net/threads/super-mario-world-16-9-wide-snes-port-for-the-nintendo-switch.686814/",
+      "cover": "https://thumbnails.libretro.com/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/Named_Boxarts/Super%20Mario%20World%20%28USA%29.png",
+      "cover_source": "Libretro thumbnails"
     },
     {
       "id": "switchports-ea434b2dbab8be",
