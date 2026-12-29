@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T22:24:30+00:00",
+    "generated_at": "2026-12-29T07:01:39+00:00",
     "sources": {
       "SwitchPorts": "406 importados",
       "HB App Store": "519 importados",
-      "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 113"
+      "GBAtemp": "127 importados"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
     "covers_checked_at": "2026-12-28T22:24:30+00:00",
     "covers_resolved": 46,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 1038,
+    "unique_records": 1043,
     "cover_breakdown": {
       "real_artwork": 46,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 475,
-      "visually_covered": 1038
+      "nx_flow_illustrations": 480,
+      "visually_covered": 1043
     }
   },
   "items": [
@@ -12490,12 +12490,42 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-b0018966c031cd",
-      "title": "[WIP] nds-nx: Nintendo DS games as native Switch homebrew (static recompilation, inspired by 3ds-nx)",
+      "id": "gbatemp-aa8944da2a1825",
+      "title": "Ultimate Switch Port Thread",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/wip-nds-nx-nintendo-ds-games-as-native-switch-homebrew-static-recompilation-inspired-by-3ds-nx.687832/",
+      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-a01f61342d48a0",
+      "title": "Star Wars Rogue Squadron II: Rogue Leader Switch Port (RogueLeaderNX)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/star-wars-rogue-squadron-ii-rogue-leader-switch-port-rogueleadernx.687904/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-7f625c273c1add",
+      "title": "[Release] Toronja Loader - load your 3DS, NDS and GBA backups as native games directly on your console (WIP)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-toronja-loader-load-your-3ds-nds-and-gba-backups-as-native-games-directly-on-your-console-wip.687698/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-427ca62c13950e",
+      "title": "Ultimate Marvel vs Capcom 3 NX (XBOX 360 ver)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/ultimate-marvel-vs-capcom-3-nx-xbox-360-ver.686870/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12510,12 +12540,32 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-cce9e14de6bfd6",
-      "title": "[Release] Starboard - 3DS-to-Switch Static Recompiler & Native Ports (1080p60)",
+      "id": "gbatemp-fda501a68dd647",
+      "title": "[Release] Persona 3 Reload on the first Switch ( 30fps stock )",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-starboard-3ds-to-switch-static-recompiler-native-ports-1080p60.687614/",
+      "discussion": "https://gbatemp.net/threads/release-persona-3-reload-on-the-first-switch-30fps-stock.688136/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-b0018966c031cd",
+      "title": "[WIP] nds-nx: Nintendo DS games as native Switch homebrew (static recompilation, inspired by 3ds-nx)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/wip-nds-nx-nintendo-ds-games-as-native-switch-homebrew-static-recompilation-inspired-by-3ds-nx.687832/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0591d178538a3d",
+      "title": "Switch Ports Daily — every unofficial Switch game port, verified, updated twice a day",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12526,6 +12576,46 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/release-8-player-split-screen-for-mario-kart-8-deluxe-on-the-original-switch-mk8dx-8p.687930/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-52cc552ab52aba",
+      "title": "[Release] NSO Icon Creator - Make your own Nintendo Switch Online profile icon",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-nso-icon-creator-make-your-own-nintendo-switch-online-profile-icon.688097/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-cce9e14de6bfd6",
+      "title": "[Release] Starboard - 3DS-to-Switch Static Recompiler & Native Ports (1080p60)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-starboard-3ds-to-switch-static-recompiler-native-ports-1080p60.687614/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-571cca4544b38b",
+      "title": "[Release] FFVI SNES Advance - Native Switch port (static recompilation) with optional 2.5D views",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-ffvi-snes-advance-native-switch-port-static-recompilation-with-optional-2-5d-views.688021/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-4b41c14f2499e2",
+      "title": "YabaSanshiro NX - Sega Saturn emulator",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/yabasanshiro-nx-sega-saturn-emulator.686378/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12570,16 +12660,6 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-aa8944da2a1825",
-      "title": "Ultimate Switch Port Thread",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-b1cec9a6b6370f",
       "title": "NX Pilot — Automate tests on a real Switch from macOS, Windows or Linux",
       "type": "Comunidad",
@@ -12596,16 +12676,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/yet-another-port-of-descent-and-descent-ii-to-the-nintendo-switch-by-cluster.687884/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-0591d178538a3d",
-      "title": "Switch Ports Daily — every unofficial Switch game port, verified, updated twice a day",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12686,16 +12756,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/english-translation-blade-arcus-rebellion-from-shining-nintendo-switch-official-pctranslation-port-translated-switch-exclusive-content.687566/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-427ca62c13950e",
-      "title": "Ultimate Marvel vs Capcom 3 NX (XBOX 360 ver)",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/ultimate-marvel-vs-capcom-3-nx-xbox-360-ver.686870/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12876,16 +12936,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/bully-anniversary-edition-bully-nx-continued.687719/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-4b41c14f2499e2",
-      "title": "YabaSanshiro NX - Sega Saturn emulator",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/yabasanshiro-nx-sega-saturn-emulator.686378/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
