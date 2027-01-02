@@ -1,22 +1,22 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T19:49:07+00:00",
+    "generated_at": "2027-01-02T06:05:00+00:00",
     "sources": {
       "SwitchPorts": "406 importados",
       "HB App Store": "519 importados",
-      "GBAtemp": "Error: HTTP Error 403: Forbidden; conservados 124"
+      "GBAtemp": "139 importados"
     },
     "notice": "Datos públicos; GBAtemp queda por verificar.",
     "covers_checked_at": "2027-01-01T19:49:07+00:00",
     "covers_resolved": 46,
     "duplicate_records_removed": 1,
     "invalid_records_removed": 0,
-    "unique_records": 1049,
+    "unique_records": 1055,
     "cover_breakdown": {
       "real_artwork": 46,
       "homebrew_icons": 517,
-      "nx_flow_illustrations": 486,
-      "visually_covered": 1049
+      "nx_flow_illustrations": 492,
+      "visually_covered": 1055
     }
   },
   "items": [
@@ -12480,32 +12480,42 @@
       "status": "Publicado en HB App Store"
     },
     {
-      "id": "gbatemp-ead10a2cbab072",
-      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
+      "id": "gbatemp-47269139a7a6ee",
+      "title": "Five Nights with Froggy 3 — Unofficial Nintendo Switch Port",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
+      "discussion": "https://gbatemp.net/threads/five-nights-with-froggy-3-unofficial-nintendo-switch-port.688322/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-7f625c273c1add",
-      "title": "[Release] Toronja Loader - load your 3DS, NDS and GBA backups as native games directly on your console (WIP)",
+      "id": "gbatemp-d71a710e6ec396",
+      "title": "[Release] CACHALOTE - game loader for your Wii, Gamecube, and some Wii U backups as native games directly on your console (WIP)",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-toronja-loader-load-your-3ds-nds-and-gba-backups-as-native-games-directly-on-your-console-wip.687698/",
+      "discussion": "https://gbatemp.net/threads/release-cachalote-game-loader-for-your-wii-gamecube-and-some-wii-u-backups-as-native-games-directly-on-your-console-wip.688151/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-53875e35b2ff16",
-      "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps (WIP)",
+      "id": "gbatemp-54ca399ec27a3b",
+      "title": "[Release] Nexus USB HATS — Install and play Switch games from HDDs, SSDs and USB flash drives",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-3ds-nx-your-own-3ds-game-backups-as-native-switch-homebrew-apps-wip.687445/",
+      "discussion": "https://gbatemp.net/threads/release-nexus-usb-hats-install-and-play-switch-games-from-hdds-ssds-and-usb-flash-drives.685800/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-ac55b121749053",
+      "title": "New Super Mario Bros DS - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/new-super-mario-bros-ds-switch-port.688321/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12530,12 +12540,112 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-d71a710e6ec396",
-      "title": "[Release] CACHALOTE - game loader for your Wii, Gamecube, and some Wii U backups as native games directly on your console (WIP)",
+      "id": "gbatemp-b71d0049c27cb3",
+      "title": "Sonic Unleashed Recompiled (Homebrew Port)",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-cachalote-game-loader-for-your-wii-gamecube-and-some-wii-u-backups-as-native-games-directly-on-your-console-wip.688151/",
+      "discussion": "https://gbatemp.net/threads/sonic-unleashed-recompiled-homebrew-port.681869/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-79b03737d65bce",
+      "title": "[Release] CarlNX v1.0.1 Stable — Native ARM64 GTA: San Andreas Port for Nintendo Switch (60+ FPS, based on sa_modern)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-carlnx-v1-0-1-stable-native-arm64-gta-san-andreas-port-for-nintendo-switch-60-fps-based-on-sa_modern.688334/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0d3c044393d490",
+      "title": "[Nintendo Switch] Raika Azahar - The 3DS Emulator aimed at base Nintendo Switch",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/nintendo-switch-raika-azahar-the-3ds-emulator-aimed-at-base-nintendo-switch.683593/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-186538d6df9d87",
+      "title": "NX Activity Log - View (slightly) more detailed play statistics!",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/nx-activity-log-view-slightly-more-detailed-play-statistics.549370/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-ead10a2cbab072",
+      "title": "[Release] Ounce2NX - Play your Switch 2 game dumps natively on a Switch 1",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-ounce2nx-play-your-switch-2-game-dumps-natively-on-a-switch-1.687303/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-aa8944da2a1825",
+      "title": "Ultimate Switch Port Thread",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-2182bf27b9241c",
+      "title": "[Release] 8-player split screen for Mario Kart 8 Deluxe on the original Switch (mk8dx-8p)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-8-player-split-screen-for-mario-kart-8-deluxe-on-the-original-switch-mk8dx-8p.687930/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-0591d178538a3d",
+      "title": "Switch Ports Daily — every unofficial Switch game port, verified, updated twice a day",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-04f12b95b92e2c",
+      "title": "Mario Kart DS - Switch Port",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-7f625c273c1add",
+      "title": "[Release] Toronja Loader - load your 3DS, NDS and GBA backups as native games directly on your console (WIP)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-toronja-loader-load-your-3ds-nds-and-gba-backups-as-native-games-directly-on-your-console-wip.687698/",
+      "status": "Por verificar",
+      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
+    },
+    {
+      "id": "gbatemp-53875e35b2ff16",
+      "title": "[Release] 3ds-nx - Your own 3DS game backups as native Switch homebrew apps (WIP)",
+      "type": "Comunidad",
+      "platform": "Nintendo Switch",
+      "source": "GBAtemp",
+      "discussion": "https://gbatemp.net/threads/release-3ds-nx-your-own-3ds-game-backups-as-native-switch-homebrew-apps-wip.687445/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12560,32 +12670,12 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-aa8944da2a1825",
-      "title": "Ultimate Switch Port Thread",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/ultimate-switch-port-thread.683071/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-0cea4a992286d4",
       "title": "Atmosphere-NX - Custom Firmware in development by SciresM",
       "type": "Comunidad",
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/atmosphere-nx-custom-firmware-in-development-by-sciresm.496832/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-0591d178538a3d",
-      "title": "Switch Ports Daily — every unofficial Switch game port, verified, updated twice a day",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/switch-ports-daily-every-unofficial-switch-game-port-verified-updated-twice-a-day.687373/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12616,16 +12706,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/beautiful-katamari-switch-port.686128/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-2182bf27b9241c",
-      "title": "[Release] 8-player split screen for Mario Kart 8 Deluxe on the original Switch (mk8dx-8p)",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-8-player-split-screen-for-mario-kart-8-deluxe-on-the-original-switch-mk8dx-8p.687930/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
@@ -12930,16 +13010,6 @@
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
     {
-      "id": "gbatemp-54ca399ec27a3b",
-      "title": "[Release] Nexus USB HATS — Install and play Switch games from HDDs, SSDs and USB flash drives",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/release-nexus-usb-hats-install-and-play-switch-games-from-hdds-ssds-and-usb-flash-drives.685800/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
       "id": "gbatemp-438f0e20324667",
       "title": "GTA 3 Mobile - Switch Port",
       "type": "Comunidad",
@@ -13136,16 +13206,6 @@
       "platform": "Nintendo Switch",
       "source": "GBAtemp",
       "discussion": "https://gbatemp.net/threads/armsx2-nx-initial-release.682645/",
-      "status": "Por verificar",
-      "description": "Publicación de la comunidad, no confirmada como descarga oficial."
-    },
-    {
-      "id": "gbatemp-04f12b95b92e2c",
-      "title": "Mario Kart DS - Switch Port",
-      "type": "Comunidad",
-      "platform": "Nintendo Switch",
-      "source": "GBAtemp",
-      "discussion": "https://gbatemp.net/threads/mario-kart-ds-switch-port.687405/",
       "status": "Por verificar",
       "description": "Publicación de la comunidad, no confirmada como descarga oficial."
     },
